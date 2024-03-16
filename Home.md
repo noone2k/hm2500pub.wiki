@@ -22,3 +22,8 @@ Diese können auch von der Firmware Version abhängen.
 3. Kompilieren
 4. Upload
 5. MQTT ...
+
+FAQ
+
+HW-Infos
+FW-Infos
