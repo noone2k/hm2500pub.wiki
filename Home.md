@@ -15,3 +15,10 @@ Zumindestens beim V2 sind einige Befehle/Antworten in der Kommunikation identisc
 Diese können auch von der Firmware Version abhängen. 
 
 
+
+(subpages - todo)
+1. Installation
+2. Konfiguration
+3. Kompilieren
+4. Upload
+5. MQTT ...
