@@ -1,7 +1,7 @@
 |topic| type |notes | HW 1 | HW 1.2 |
 |-----|------|------|------|--------|
-|b2500/1/battery/discharge_threshold|numer|lesen der Entladeschwelle|X|X|
-|b2500/1/battery/discharge_threshold/set|number|schreiben der Entladeschwelle|X|X|
+|b2500/1/battery/discharge_threshold|number|lesen der Entladeschwelle|X|X|
+|b2500/1/battery/discharge_threshold/set|number|schreiben der Entladeschwelle|X|-|
 |b2500/1/battery/dod|number|Entladetiefe|X|X|
 |b2500/1/battery/dod/set|number|setzen der Entladetiefe|X|X|
 |b2500/1/battery/remaining_capacity|number|Kapazität in Wh|X|X|
@@ -9,12 +9,14 @@
 |b2500/1/bluetooth/enabled|string|Bluetooth ON/OFF|X|X|
 |b2500/1/device/ble_mac|string|mac der Bluetooth-Adresse|X|X|
 |b2500/1/device/ble_ok|string|Bluetooth verbunden ON/OFF|X|X|
+|b2500/1/device/factory_settings/set|string|Werkseinstellungen laden, PRESS senden|X|X|
 |b2500/1/device/fc41d_fw|string|Firmwareversion des Kommunikationsmodules|X|X|
 |b2500/1/device/fw_version|string|Firmwareversion des Gerätes|X|X|
 |b2500/1/device/id|string|Geräte-id|X|X|
 |b2500/1/device/last_response|string|letzte Antwort|X|X|
-|b2500/1/device/mode|||X|X|
+|b2500/1/device/mode|string|charge - discharge - flow - passthrough - pt2|X|X|
 |b2500/1/device/mqtt_ok|string|MQTT verbunden ON/OFF|X|X|
+|b2500/1/device/device_reboot/set|string|Speicher rebooten, PRESS senden|X|X|
 |b2500/1/device/region|string|Land, Region , z.b. EU|X|X|
 |b2500/1/device/scene|string|Tag/Nacht|X|X|
 |b2500/1/device/temp1|number|Temperatur 1|X|X|
@@ -53,28 +55,28 @@
 |b2500/npw/enabled/set|||X|-|
 |b2500/npw/max_limit|||X|-|
 |b2500/npw/max_limit/set|||X|-|
-|b2500/S/power/power|||X|X|
-|b2500/S/pv/power|||X|X|
+|b2500/S/power/power|number|gesamt power out bat1 und bat2|X|X|
+|b2500/S/pv/power|number|gesamt pv in bat1 und bat2|X|X|
 
 additional topics for v1.2/v2
 
 |topic| type |notes | HW 1 | HW 1.2 |
 |-----|------|------|------|--------|
-|b2500v2/1/device/loadfirst|||-|X|
-|b2500v2/1/device/loadfirst/set|||-|X|
-|b2500v2/1/timer/0/enabled/set|||-|X|
-|b2500v2/1/timer/1/enabled|||-|X|
-|b2500v2/1/timer/1/enabled/set|||-|X|
+|b2500v2/1/device/loadfirst||off = laden und entladen, on = erst laden dann entladen|-|X|
+|b2500v2/1/device/loadfirst/set||setzen von loadfirst|-|X|
+|b2500v2/1/timer/0/enabled/set||setze alle timer auf disabled|-|X|
+|b2500v2/1/timer/1/enabled||Timer 1 eingeschaltet|-|X|
+|b2500v2/1/timer/1/enabled/set||Timer 1 ein-/ausschalten|-|X|
 |b2500v2/1/timer/1/value|||-|X|
-|b2500v2/1/timer/1/power|||-|X|
-|b2500v2/1/timer/2/enabled|||-|X|
-|b2500v2/1/timer/2/enabled/set|||-|X|
+|b2500v2/1/timer/1/power||Timer 1 aktuell gesetzer output|-|X|
+|b2500v2/1/timer/2/enabled||Timer 2 eingeschaltet|-|X|
+|b2500v2/1/timer/2/enabled/set||Timer 2 ein-/ausschalten|-|X|
 |b2500v2/1/timer/2/value|||-|X|
-|b2500v2/1/timer/2/power|||-|X|
-|b2500v2/1/timer/3/enabled|||-|X|
-|b2500v2/1/timer/3/enabled/set|||-|X|
-|b2500v2/1/timer/3/power|||-|X|
-|b2500v2/1/timer/3/power/set|||-|X|
+|b2500v2/1/timer/2/power||Timer 2 aktuell gesetzer output|-|X|
+|b2500v2/1/timer/3/enabled||Timer 3 eingeschaltet|-|X|
+|b2500v2/1/timer/3/enabled/set||Timer 3 ein-/ausschalten|-|X|
+|b2500v2/1/timer/3/power||Timer 3 aktuell gesetzer output|-|X|
+|b2500v2/1/timer/3/power/set|number|Timer 3 setze output power|-|X|
 
 
 |batterie cells / stats |||||
@@ -93,11 +95,6 @@ additional topics for v1.2/v2
 |still unsorted / sorted out|
 |---------------------------|
 |b2500/1/bluetooth/enabled/set|
-|b2500/1/device/device_reboot/set|
-|b2500/1/device/factory_settings/set|
-|b2500/1/test/cmd11/set|
-|b2500/1/test/cmd1e/set|
-|b2500/1/test/hw_reset/set|
 |b2500/1/test/mqtt/set|
 |b2500/1/test/notify/set|
 |b2500/1/test/wifi/set|
