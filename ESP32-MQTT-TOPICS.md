@@ -95,6 +95,4 @@ additional topics for v1.2/v2
 |still unsorted / sorted out|
 |---------------------------|
 |b2500/1/bluetooth/enabled/set|
-|b2500/1/test/mqtt/set|
-|b2500/1/test/notify/set|
-|b2500/1/test/wifi/set|
+
