@@ -14,7 +14,7 @@
 | **1.35**|           |           | **RELEASE** |
 | 1.37  |           |           |            |
 |       |   0x20    |   STRING  |   set own MQTT    |
-|       |           |           |   `0|1<.,.>HOST<.,.>PORT<.,.>USER<.,.>PASSWD<.,.>` |
+|       |           |           |   0<.,.>HOST<.,.>PORT<.,.>USER<.,.>PASSWD<.,.> |
 |       |           |           |   0   = no ssl|
 |       |           |           |   1   = encryption|
 |       |           |           |   note: leaving user/passwd empty works ...|
