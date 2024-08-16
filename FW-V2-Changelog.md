@@ -1,0 +1,19 @@
+
+| FW    |   cmd     |   param   | diz   |
+|-------|-----------|-----------|-------|
+| **1.60**| | | **RELEASE** | 
+|         |0x11     | 0x00 | enable adaptiv |
+|         |0x12     | 0x00 | set timers |
+|         |0x13     | 0x00 | get timers |
+| **212.18**| | | **RELEASE** | 
+|         |0x21     | 0x0   | reset to original mqtt ( amazon/hametech - app/remote ) |
+| **216.18**    |       |         | **Release** |
+|           |0x2a   | 0x01    | ??? |
+|           |0x2b   | 0x01    | ??? |
+|           |0x2c   | ???     | ??? |
+|           |||
+
+
+**_notes_**
+
+* habe erst ab version 1.60 bei der v2 angefangen, die befehle könnten also schon vorher da gewesen sein ;)
