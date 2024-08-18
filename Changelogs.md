@@ -5,22 +5,23 @@
 | 123 | Auslieferungsversion | Release |          |
 | 124 | 2nd Charge           | Release |          |
 | 131 | Only upgrade with independent boot between v131 and v132 | Release       |          |
-| 132 | Only upgrade to v123 version                     | Release |          |
-| 132 | v124 or above upgraded version                     | Release |          |
+| 132¹ | Only upgrade to v123 version                     | Release |          |
+| 132¹ | v124 or above upgraded version                     | Release |          |
 | 135 | New certificate, 0 degree pass-through | Release        |  18.3.2024        |
 | 137 | Switch delay | Release | 23.04.2024 |
 | 138 | Parallel communication ( MQTT ) | Release | 13.05.2024 |
 | 139 | Optimize discharge lithium protection | Beta | 07.06.2024 |
-| 140 | Push carefully to eliminate the short circuit | Beta | 12.06.2024 |
+| 140² | Push carefully to eliminate the short circuit | Beta | 12.06.2024 |
 
-Die 132 gibt es in zwei Ausführungungen. Einmal von der 1.23 und von 124 ( Charge 1 und 2 - Bootloader dependant ? )
+¹ Die 132 gibt es in zwei Ausführungungen. Einmal von der 1.23 und von 124 ( Charge 1 und 2 - Bootloader dependant ? )
+² Bei der 140 kann es vorkommen, das es zu einem Bootloop kommt. Dieser verschwindet, sobald man wieder Power zuführt.
 
 # V1.2/V2
 
 | FW  | Notes                | Type    | Released |
 |-----|----------------------|---------|----------|
 | 119 | Auslieferungsversion 2nd Generation| Release |          |
-| 157 | New certificate, zero degree transparent transmission                     | Release | 20.03.2024 |
+| 157 | New certificate, 0 degree pass-through | Release | 20.03.2024 |
 | 160 | Parallel communication ( MQTT ) | Release | 30.04.2024 |
 | 163 | Charge and discharge at the same time | Release | 09.05.2024 |
 |     |                      |         |          |
