@@ -21,8 +21,8 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 |       |      |                               |                 |                 |
 | cd=12 |      | ???                           |                 | V2              |
 | cd=13 |      | Abfrage: Zellinfos            |                 | V2              |
-| cd=14 |      | Abfrage: ???                  |                 | V2              |
-| cd=15 |      | Abfrage: ???                  |                 | V2              |
+| cd=14 |      | Abfrage: Status 1             |                 | V2              |
+| cd=15 |      | Abfrage: Status 2             |                 | V2              |
 | cd=16 |      | Abfrage: ???                  |                 | V2              |
 |       |      |                               |                 |                 |
 | cd=17 |      | Ladeeinstellungen             | ~ 03 - no flash | 214.1 |
