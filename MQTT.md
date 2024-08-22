@@ -125,7 +125,7 @@ notes:
 | c1 |      | ??? |                 |                 |
 | c2 |      | ??? |                 |                 |
 
-**Befehl cd=15** Status ( similar cd=01 - split into 15/16 )
+**Befehl cd=15** Status 1 ( similar cd=01 - split into 15/16 )
 > pe=67,vv=216,sv=17,cs=0,cd=0,am=0,do=100,lv=0,cj=2,kn=1500,b1=0,b2=0,d1=0,e1=0:30,f1=6:30,h1=260,d2=0,e2=12:30,f2=20:30,h2=123,d3=0,e3=0:0,f3=24:0,h3=80,tl=27,th=27,tc=0,tf=0,fc=202310231502,id=5,a0=67,a1=0,a2=0,l0=2,l1=0,ws=-71,r3=0,r4=0,r5=131
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
@@ -133,7 +133,7 @@ notes:
 | pe |      | Battery percentage               |                 |                 |
 | vv |      | Device version number               |                 |                 |
 | | | | | |
-| sv |      | Device SUB version number               |                 |                 |
+| sv |      | Device SUB version number               | new compared to cd=01 |                 |
 | | | | | |
 | cs |      | Charging settings               |                 |                 |
 | cd |      | Discharge settings               |                 |                 |
@@ -171,12 +171,12 @@ notes:
 | l0 |      | Host battery sign position |                 | 212.17 |
 | l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
 | | | | | |
-| ws |      | unknown ( wifi signal ? )|               | 216.17 |
-| r3 |      | unknown               |                 | 216.17 |
-| r4 |      | unknown               |                 | 216.17 |
-| r5 |      | unknown               |                 | 216.17 |
+| ws |      | unknown ( wifi signal ? )| new compared to cd=01 | 216.17 |
+| r3 |      | unknown               | new compared to cd=01 | 216.17 |
+| r4 |      | unknown               | new compared to cd=01 | 216.17 |
+| r5 |      | unknown               | new compared to cd=01 | 216.17 |
 
-**Befehl cd=16** Status ( similar cd=01 - split into 15/16 )
+**Befehl cd=16** Status 2 ( similar cd=01 - split into 15/16 )
 > p1=1,p2=1,m1=31257,m2=31257,w1=41,w2=43,e1=0,e2=0,o1=0,o2=0,i1=182,i2=182,g1=0,g2=0,sg=0,sp=80,st=0
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
@@ -184,20 +184,20 @@ notes:
 | p1 |      | Solar input status 1               |                 |                 |
 | p2 |      | Solar input status 2               |                 |                 |
 | | | | | |
-| m1 |      | unknown               |                 |                 |
-| m2 |      | unknown               |                 |                 |
+| m1 |      | unknown               | new compared to cd=01 |                 |
+| m2 |      | unknown               | new compared to cd=01                 |                 |
 | | | | | |
 | w1 |      | Solar input power 1               |                 |                 |
 | w2 |      | Solar input power 2               |                 |                 |
 | | | | | |
-| e1 |      | unknown               |                 |                 |
-| e2 |      | unknown               |                 |                 |
+| e1 |      | unknown               | new compared to cd=01 |                 |
+| e2 |      | unknown               | new compared to cd=01 |                 |
 | | | | | |
 | o1 |      | Output State 1               |                 |                 |
 | o2 |      | Output State 2               |                 |                 |
 | | | | | |
-| i1 |      | unknown               |                 |                 |
-| i2 |      | unknown               |                 |                 |
+| i1 |      | unknown               |  new compared to cd=01 |                 |
+| i2 |      | unknown               |  new compared to cd=01 |                 |
 | | | | | |
 | g1 |      | Output power 1               |                 |                 |
 | g2 |      | Output power 2               |                 |                 |
