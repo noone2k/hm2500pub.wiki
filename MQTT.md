@@ -20,10 +20,10 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 | cd=11 |      | Werkseinstellungen            |                 |                 |
 |       |      |                               |                 |                 |
 | cd=12 |      | ???                           |                 | V2              |
-| cd=13 |      | Abfrage: Zellinfos            |                 | V2              |
-| cd=14 |      | Abfrage: Status 1             |                 | V2              |
-| cd=15 |      | Abfrage: Status 2             |                 | V2              |
-| cd=16 |      | Abfrage: ???                  |                 | V2              |
+| cd=13 |      | Abfrage: Zellinfos            |                 | 216.17 |
+| cd=14 |      | Abfrage: Status 1             |                 | 216.17 |
+| cd=15 |      | Abfrage: Status 2             |                 | 216.17 |
+| cd=16 |      | Abfrage: ???                  |                 | 216.17 |
 |       |      |                               |                 |                 |
 | cd=17 |      | Ladeeinstellungen             | ~ 03 - no flash | 214.1 |
 | cd=18 |      | Entladeeinstellungen          | ~ 04 - no flash | 214.1 |
@@ -171,10 +171,10 @@ notes:
 | l0 |      | Host battery sign position |                 | 212.17 |
 | l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
 | | | | | |
-| ws |      | unknown ( wifi signal ? )|               | 216.xx |
-| r3 |      | unknown               |                 | 216.xx |
-| r4 |      | unknown               |                 | 216.xx |
-| r5 |      | unknown               |                 | 216.xx |
+| ws |      | unknown ( wifi signal ? )|               | 216.17 |
+| r3 |      | unknown               |                 | 216.17 |
+| r4 |      | unknown               |                 | 216.17 |
+| r5 |      | unknown               |                 | 216.17 |
 
 **Befehl cd=16** Status ( similar cd=01 - split into 15/16 )
 > p1=1,p2=1,m1=31257,m2=31257,w1=41,w2=43,e1=0,e2=0,o1=0,o2=0,i1=182,i2=182,g1=0,g2=0,sg=0,sp=80,st=0
