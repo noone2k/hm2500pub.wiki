@@ -35,9 +35,9 @@
 | 215.3 | Parallel connection ( MQTT ) is lost, restart to search | Beta | 19.07.2024 |
 | 215.4 | beta | beta | 08.08.2024 |
 | 200.5 | Test package cutting failure for customers | Beta | 08.08.2024 |
-| 215.5 | Test CT for customers using microinverters with rated power other than 800W | beta | 15.08.2024 |
+| 215.5 | Test CT for customers using microinverters with rated power other than 800W | Beta | 15.08.2024 |
 | 216.17 | Forced charging, CT search, AP compatibility | Release | 16.08.2024 |
-|     |                      |         |          |
+| 217.21 | Packets cannot be cut when fully charged. Determine the dod before searching for the CT channel. | Beta | 21.08.2024 |
 |     |                      |         |          |
 |     |                      |         |          |
 |     |                      |         |          |

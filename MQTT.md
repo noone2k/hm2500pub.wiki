@@ -1,0 +1,231 @@
+# interne MQTT Schnitstelle
+
+Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Aufrufe über euren eigenen MQTT-Server auszuführen.
+
+
+
+# Befehle
+
+| cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|------|-------------------------------|-----------------|-----------------|
+| cd=01 |      | Abfrage: Status               |                 |                 |
+| cd=03 |      | Ladeeinstellungen             |                 |                 |
+| cd=04 |      | Entladeeinstellungen          |                 |                 |
+| cd=05 |      | DOD                           |                 |                 |
+| cd=06 |      | Discharge Threshold           |                 | V1              |
+| cd=07 |      | Timer/Adaptive Mode           |                 | V2              |
+| cd=08 |      | Zeit setzen                   |                 |                 |
+| cd=09 |      | Zeitzone setzen               |                 |                 |
+| cd=10 |      | Neustart                      |                 |                 |
+| cd=11 |      | Werkseinstellungen            |                 |                 |
+|       |      |                               |                 |                 |
+| cd=12 |      | ???                           |                 | V2              |
+| cd=13 |      | Abfrage: Zellinfos            |                 | V2              |
+| cd=14 |      | Abfrage: ???                  |                 | V2              |
+| cd=15 |      | Abfrage: ???                  |                 | V2              |
+| cd=16 |      | Abfrage: ???                  |                 | V2              |
+|       |      |                               |                 |                 |
+| cd=17 |      | Ladeeinstellungen             | ~ 03 - no flash | 214.1 |
+| cd=18 |      | Entladeeinstellungen          | ~ 04 - no flash | 214.1 |
+| cd=19 |      | DOD                           | ~ 05 - no flash | 214.1 |
+| cd=20 |      | Timer/Adaptive Mode           | ~ 07 - no flash | 214.1 |
+|       |      |                               |                 |                 |
+| cd=21 |      | Abfrage: ???                  |                 | 215.x |
+| cd=22 |      | ???                           |                 | 215.x              |
+| cd=23 |      | ???                           |                 | 215.x |
+| cd=24 |      | Abfrage: "Fire"-Schnittstelle |                 | 215.x |
+|       |      |                               |                 |                 |
+| cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
+
+
+notes:
+¹ Wenn keine HW Version angegeben wird, betrifft es BEIDE. Bei Angabe einer FW Version, gilt die Funktion AB dieser Version.
+
+
+# Antworten
+
+**Befehl cd=01** Status
+
+| cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|------|-------------------------------|-----------------|-----------------|
+| p1 |      | Solar input status 1               |                 |                 |
+| p2 |      | Solar input status 2               |                 |                 |
+| w1 |      | Solar input power 1               |                 |                 |
+| w2 |      | Solar input power 2               |                 |                 |
+| pe |      | Battery percentage               |                 |                 |
+| vv |      | Device version number               |                 |                 |
+| cs |      | Charging settings               |                 |                 |
+| cd |      | Discharge settings               |                 |                 |
+| am |      | AM               |                 |                 |
+| o1 |      | Output State 1               |                 |                 |
+| o2 |      | Output State 2               |                 |                 |
+| do |      | dod discharge depth               |                 |                 |
+| lv |      | Battery output threshold               |                 |                 |
+| cj |      | Scene               |                 |                 |
+| kn |      | Battery capacity               |                 |                 |
+| g1 |      | Output power 1               |                 |                 |
+| g2 |      | Output power 2               |                 |                 |
+| b1 |      | power pack 1 connected               |                 |                 |
+| b2 |      | power pack 2 connected             |                 |                 |
+| md |      | Discharge setting mode               |                 |                 |
+| | | | | |
+| d1 |      | Time1 enable status               |                 |                 |
+| e1 |      | Time1 start time               |                 |                 |
+| f1 |      | Time1 end time               |                 |                 |
+| h1 |      | Time1 output value               |                 |                 |
+| d2 |      | Time2 enable status               |                 |                 |
+| e2 |      | Time2 start time               |                 |                 |
+| f2 |      | Time2 end time               |                 |                 |
+| h2 |      | Time2 output value               |                 |                 |
+| d3 |      | Time3 enable status               |                 |                 |
+| e3 |      | Time3 start time               |                 |                 |
+| f3 |      | Time3 end time               |                 |                 |
+| h3 |      | Time3 output value               |                 |                 |
+| | | | | |
+| sg |      | sensor connected               |                 |                 |
+| sp |      | Automatic power size of the monitor |                 |                 |
+| st |      | The power transmitted by the monitor |                 |                 |
+| | | | | |
+| tl |      | Minimum temperature of battery cells |                 |                 |
+| th |      | Maximum temperature of battery cells |                 |                 |
+| tc |      | Charging temperature alarm |                 |                 |
+| tf |      | Discharge temperature alarm |                 |                 |
+| ts |      | Signal WiFi signal detection |                 |                 |
+| fc |      | Chip fc4 version number |                 |                 |
+| id |      | Device ID |                 |212.17 |
+| a0 |      | Host battery capacity |                 | 212.17 |
+| a1 |      | Extra 1 battery capacity |                 | 212.17 |
+| a2 |      | Extra 1 battery capacity |                 | 212.17 |
+| l0 |      | Host battery sign position |                 | 212.17 |
+| l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
+| | | | | |
+| c0 |      | unknown               |                 | 216.xx |
+| c1 |      | unknown               |                 | 216.xx |
+
+
+
+**Befehl cd=13** Zellinfos
+> a0=3366,a1=3366,a2=3366,a3=3367,a4=3367,a5=3366,a6=3367,a7=3366,a8=3367,a9=3367,aa=3367,ab=3367,ac=3367,ad=3367,ae=0,af=0,b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0,b7=0,b8=0,b9=0,ba=0,bb=0,bc=0,bd=0,be=0,bf=0,c0=0,c1=0,c2=0,c3=0,c4=0,c5=0,c6=0,c7=0,c8=0,c9=0,ca=0,cb=0,cc=0,cd=0,ce=0,cf=0
+
+**Befehl cd=14** ???
+> ds=0,ps=4,ch=255,as=0,e0=0,e1=0,op=80,cp=0,cr=0,c0=0,c1=0,c2=0
+
+| cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|------|-------------------------------|-----------------|-----------------|
+| ds |      | ??? |                 |                 |
+| ps |      | ??? |                 |                 |
+| ch |      | ??? |                 |                 |
+| as |      | ??? |                 |                 |
+| e0 |      | ??? |                 |                 |
+| e1 |      | ??? |                 |                 |
+| op |      | ??? |                 |                 |
+| cp |      | ??? |                 |                 |
+| cr |      | ??? |                 |                 |
+| c0 |      | ??? |                 |                 |
+| c1 |      | ??? |                 |                 |
+| c2 |      | ??? |                 |                 |
+
+**Befehl cd=15** Status ( similar cd=01 - split into 15/16 )
+> pe=67,vv=216,sv=17,cs=0,cd=0,am=0,do=100,lv=0,cj=2,kn=1500,b1=0,b2=0,d1=0,e1=0:30,f1=6:30,h1=260,d2=0,e2=12:30,f2=20:30,h2=123,d3=0,e3=0:0,f3=24:0,h3=80,tl=27,th=27,tc=0,tf=0,fc=202310231502,id=5,a0=67,a1=0,a2=0,l0=2,l1=0,ws=-71,r3=0,r4=0,r5=131
+
+| cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|------|-------------------------------|-----------------|-----------------|
+| pe |      | Battery percentage               |                 |                 |
+| vv |      | Device version number               |                 |                 |
+| | | | | |
+| sv |      | Device SUB version number               |                 |                 |
+| | | | | |
+| cs |      | Charging settings               |                 |                 |
+| cd |      | Discharge settings               |                 |                 |
+| am |      | AM               |                 |                 |
+| do |      | dod discharge depth               |                 |                 |
+| lv |      | Battery output threshold               |                 |                 |
+| cj |      | Scene               |                 |                 |
+| kn |      | Battery capacity               |                 |                 |
+| b1 |      | power pack 1 connected               |                 |                 |
+| b2 |      | power pack 2 connected             |                 |                 |
+| | | | | |
+| d1 |      | Time1 enable status               |                 |                 |
+| e1 |      | Time1 start time               |                 |                 |
+| f1 |      | Time1 end time               |                 |                 |
+| h1 |      | Time1 output value               |                 |                 |
+| d2 |      | Time2 enable status               |                 |                 |
+| e2 |      | Time2 start time               |                 |                 |
+| f2 |      | Time2 end time               |                 |                 |
+| h2 |      | Time2 output value               |                 |                 |
+| d3 |      | Time3 enable status               |                 |                 |
+| e3 |      | Time3 start time               |                 |                 |
+| f3 |      | Time3 end time               |                 |                 |
+| h3 |      | Time3 output value               |                 |                 |
+| | | | | |
+| tl |      | Minimum temperature of battery cells |                 |                 |
+| th |      | Maximum temperature of battery cells |                 |                 |
+| tc |      | Charging temperature alarm |                 |                 |
+| tf |      | Discharge temperature alarm |                 |                 |
+| fc |      | Chip fc4 version number |                 |                 |
+| | | | | |
+| id |      | Device ID |                 |212.17 |
+| a0 |      | Host battery capacity |                 | 212.17 |
+| a1 |      | Extra 1 battery capacity |                 | 212.17 |
+| a2 |      | Extra 1 battery capacity |                 | 212.17 |
+| l0 |      | Host battery sign position |                 | 212.17 |
+| l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
+| | | | | |
+| ws |      | unknown ( wifi signal ? )|               | 216.xx |
+| r3 |      | unknown               |                 | 216.xx |
+| r4 |      | unknown               |                 | 216.xx |
+| r5 |      | unknown               |                 | 216.xx |
+
+**Befehl cd=16** Status ( similar cd=01 - split into 15/16 )
+> p1=1,p2=1,m1=31257,m2=31257,w1=41,w2=43,e1=0,e2=0,o1=0,o2=0,i1=182,i2=182,g1=0,g2=0,sg=0,sp=80,st=0
+
+| cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|------|-------------------------------|-----------------|-----------------|
+| p1 |      | Solar input status 1               |                 |                 |
+| p2 |      | Solar input status 2               |                 |                 |
+| | | | | |
+| m1 |      | unknown               |                 |                 |
+| m2 |      | unknown               |                 |                 |
+| | | | | |
+| w1 |      | Solar input power 1               |                 |                 |
+| w2 |      | Solar input power 2               |                 |                 |
+| | | | | |
+| e1 |      | unknown               |                 |                 |
+| e2 |      | unknown               |                 |                 |
+| | | | | |
+| o1 |      | Output State 1               |                 |                 |
+| o2 |      | Output State 2               |                 |                 |
+| | | | | |
+| i1 |      | unknown               |                 |                 |
+| i2 |      | unknown               |                 |                 |
+| | | | | |
+| g1 |      | Output power 1               |                 |                 |
+| g2 |      | Output power 2               |                 |                 |
+| | | | | |
+| sg |      | sensor connected               |                 |                 |
+| sp |      | Automatic power size of the monitor |                 |                 |
+| st |      | The power transmitted by the monitor |                 |                 |
+
+
+**Befehl cd=21** ???
+> cf=158108208,df=156983043
+
+| cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|------|-------------------------------|-----------------|-----------------|
+| cf |      | unknown |                 |                 |
+| df |      | unknown |                 |                 |
+
+
+**Befehl cd=24** "Fire"-Schnittstelle
+> id=1003,s=360,c=30,i=0,p=600
+
+| cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|------|-------------------------------|-----------------|-----------------|
+| id |      | Microinverter Code |                 |                 |
+| s |      | Microinverter Start Zeit               |                 |                 |
+| c |      | Microinverter capacitor discharge time               |                 |                 |
+| i |      | Compatibiltäts Modus ? |                 |                 |
+| p |      | Microinverter rated power               |                 |                 |
+
+
+**Befehl cd=30** Fehlercodes
