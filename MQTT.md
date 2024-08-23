@@ -19,7 +19,7 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 | cd=10 |      | Neustart                      |                 |                 |
 | cd=11 |      | Werkseinstellungen            |                 |                 |
 |       |      |                               |                 |                 |
-| cd=12 |      | ???                           |                 | V2              |
+| cd=12 |      | Befehl: ???                   |                 | V2              |
 | cd=13 |      | Abfrage: Zellinfos            |                 | 216.17 |
 | cd=14 |      | Abfrage: Status 1             |                 | 216.17 |
 | cd=15 |      | Abfrage: Status 2             |                 | 216.17 |
@@ -31,8 +31,8 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 | cd=20 |      | Timer/Adaptive Mode           | ~ 07 - no flash | 214.1 |
 |       |      |                               |                 |                 |
 | cd=21 |      | Abfrage: ???                  |                 | 215.x |
-| cd=22 |      | ???                           |                 | 215.x              |
-| cd=23 |      | ???                           |                 | 215.x |
+| cd=22 |      | Befehl: ???                   |                 | 215.x              |
+| cd=23 |      | Befehl: ???                   |                 | 215.x |
 | cd=24 |      | Abfrage: "Fire"-Schnittstelle |                 | 215.x |
 |       |      |                               |                 |                 |
 | cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
