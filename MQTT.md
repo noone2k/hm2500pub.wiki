@@ -19,28 +19,28 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 | cd=10 |      | Neustart                      |                 |                 |
 | cd=11 |      | Werkseinstellungen            |                 |                 |
 |       |      |                               |                 |                 |
-| cd=12 |      | Befehl: ???                   |                 | V2              |
-| cd=13 |      | Abfrage: Zellinfos            |                 | 216.17 |
-| cd=14 |      | Abfrage: Status 1             |                 | 216.17 |
-| cd=15 |      | Abfrage: Status 2             |                 | 216.17 |
-| cd=16 |      | Abfrage: ???                  |                 | 216.17 |
+| cd=12 |      | Befehl: ???                   |                 | ?              |
+| cd=13 |      | Abfrage: Zellinfos            |                 | 215.3² |
+| cd=14 |      | Abfrage: Status 1             |                 | 215.3 |
+| cd=15 |      | Abfrage: Status 2             |                 | 215.3 |
+| cd=16 |      | Abfrage: ???                  |                 | 215.3 |
 |       |      |                               |                 |                 |
-| cd=17 |      | Ladeeinstellungen             | ~ 03 - no flash | 214.1 |
-| cd=18 |      | Entladeeinstellungen          | ~ 04 - no flash | 214.1 |
-| cd=19 |      | DOD                           | ~ 05 - no flash | 214.1 |
-| cd=20 |      | Timer/Adaptive Mode           | ~ 07 - no flash | 214.1 |
+| cd=17 |      | Ladeeinstellungen             | ~ 03 - no flash | 214.13 |
+| cd=18 |      | Entladeeinstellungen          | ~ 04 - no flash | 214.13 |
+| cd=19 |      | DOD                           | ~ 05 - no flash | 214.13 |
+| cd=20 |      | Timer/Adaptive Mode           | ~ 07 - no flash | 214.13 |
 |       |      |                               |                 |                 |
-| cd=21 |      | Abfrage: ???                  |                 | 215.x |
-| cd=22 |      | Befehl: ???                   |                 | 215.x              |
-| cd=23 |      | Befehl: ???                   |                 | 215.x |
-| cd=24 |      | Abfrage: "Fire"-Schnittstelle |                 | 215.x |
+| cd=21 |      | Abfrage: ???                  |                 |  216.17 |
+| cd=22 |      | Befehl: ???                   |                 | ?              |
+| cd=23 |      | Befehl: ???                   |                 | ? |
+| cd=24 |      | Abfrage: "Fire"-Schnittstelle |                 | 216.17 |
 |       |      |                               |                 |                 |
 | cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
 
 
 notes:
 ¹ Wenn keine HW Version angegeben wird, betrifft es BEIDE. Bei Angabe einer FW Version, gilt die Funktion AB dieser Version.
-
+² Ab 214.2 bereits implementiert, aber noch fehlerhaft ( auch 215.5 ), korrekt funktioniert sie nur ab 215.3
 
 # Antworten
 
@@ -54,6 +54,7 @@ notes:
 | w2 |      | Solar input power 2               |                 |                 |
 | pe |      | Battery percentage               |                 |                 |
 | vv |      | Device version number               |                 |                 |
+| sv |      | Device Subversion number               |                 | 215.3 |
 | cs |      | Charging settings               |                 |                 |
 | cd |      | Discharge settings               |                 |                 |
 | am |      | AM               |                 |                 |
@@ -99,8 +100,8 @@ notes:
 | l0 |      | Host battery sign position |                 | 212.17 |
 | l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
 | | | | | |
-| c0 |      | unknown               |                 | 216.xx |
-| c1 |      | unknown               |                 | 216.xx |
+| c0 |      | unknown               |                 | 216.17 |
+| c1 |      | unknown               |                 | 216.17 |
 
 
 
