@@ -31,8 +31,8 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 | cd=20 |      | Timer/Adaptive Mode           | ~ 07 - no flash | 214.13 |
 |       |      |                               |                 |                 |
 | cd=21 |      | Abfrage: ???                  |                 |  216.17 / 141.5 |
-| cd=22 |      | Befehl: ???                   |                 | ?              |
-| cd=23 |      | Befehl: ???                   |                 | ? |
+| cd=22 |      | Befehl: ???                   |                 | V2 ?            |
+| cd=23 |      | Befehl: ???                   |                 | V2 ? |
 | cd=24 |      | Abfrage: "Fire"-Schnittstelle |                 | 216.17 |
 |       |      |                               |                 |                 |
 | cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
@@ -41,6 +41,7 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 notes:
 ¹ Wenn keine HW Version angegeben wird, betrifft es BEIDE. Bei Angabe einer FW Version, gilt die Funktion AB dieser Version.
 ² Ab 214.2 bereits implementiert, aber noch fehlerhaft ( auch 215.5 ), korrekt funktioniert sie nur ab 215.3
+
 
 # Antworten
 
