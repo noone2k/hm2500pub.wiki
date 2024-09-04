@@ -41,6 +41,6 @@
 | 215.5 | Test CT for customers using microinverters with rated power other than 800W | Beta | 15.08.2024 |
 | 216.17 | Forced charging, CT search, AP compatibility | Release | 16.08.2024 |
 | 217.21 | Packets cannot be cut when fully charged. Determine the dod before searching for the CT channel. | Beta | 21.08.2024 |
-|     |                      |         |          |
-|     |                      |         |          |
-|     |                      |         |          |
+| 217.22 | 1. When all packages are fully charged, package cutting is not allowed. - 2. Before searching for the CT channel, if the current packet undervoltage or dod situation occurs, the CT channel cannot be searched for; there are two ways to relieve it: a. Exit the CT mode.b. Charge the device input until the dod is released. 217.22 - 3. Use mqtt high-frequency access to modify the correct channel voltage value.  | beta | 28.08.2024 |
+| 217.23 | Eliminate secondary overcharge protection detection | beta    | 03.09.2024 |
+| 217.24 | Solved the problem that the output power is lower than the setting according to customer feedback | beta     | 04.09.2024 |

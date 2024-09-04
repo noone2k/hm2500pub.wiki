@@ -42,7 +42,6 @@ notes:
 ¹ Wenn keine HW Version angegeben wird, betrifft es BEIDE. Bei Angabe einer FW Version, gilt die Funktion AB dieser Version.
 ² Ab 214.2 bereits implementiert, aber noch fehlerhaft ( auch 215.5 ), korrekt funktioniert sie nur ab 215.3
 
-
 # Antworten
 
 **Befehl cd=01** Status
@@ -183,8 +182,8 @@ notes:
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
-| p1 |      | Solar input status 1               |                 |                 |
-| p2 |      | Solar input status 2               |                 |                 |
+| p1 |      | Solar input status 1               | 0 = off / 1 = on / 2 = transparent |                 |
+| p2 |      | Solar input status 2               | ^^                |                 |
 | | | | | |
 | m1 |      | unknown               | new compared to cd=01 |                 |
 | m2 |      | unknown               | new compared to cd=01                 |                 |
@@ -195,8 +194,8 @@ notes:
 | e1 |      | unknown               | new compared to cd=01 |                 |
 | e2 |      | unknown               | new compared to cd=01 |                 |
 | | | | | |
-| o1 |      | Output State 1               |                 |                 |
-| o2 |      | Output State 2               |                 |                 |
+| o1 |      | Output State 1               | 0 = off / 1 = on          |                 |
+| o2 |      | Output State 2               | ^^                |                 |
 | | | | | |
 | i1 |      | unknown               |  new compared to cd=01 |                 |
 | i2 |      | unknown               |  new compared to cd=01 |                 |
