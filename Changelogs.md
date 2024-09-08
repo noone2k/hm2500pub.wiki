@@ -14,6 +14,7 @@
 | 140² | Push carefully to eliminate the short circuit | Beta | 12.06.2024 |
 | 141.5 | Parallel machine (MQTT) loss optimization, data upload | Beta | 23.08 |
 | 141.7³ | Based on 141.5 with short circuit protection turned off. | Beta | 23.08 |
+| 141.11 | Optimized transparent transmission to discharge for 6 minutes, compatible with Deye relay | Beta | 05.09.2024 |
 
 ¹ Die 132 gibt es in zwei Ausführungungen. Einmal von der 1.23 und von 124 ( Charge 1 und 2 - Bootloader dependant ? )
 ² Bei der 140 kann es vorkommen, das es zu einem Bootloop kommt. Dieser verschwindet, sobald man wieder Power zuführt.
@@ -41,6 +42,8 @@
 | 215.5 | Test CT for customers using microinverters with rated power other than 800W | Beta | 15.08.2024 |
 | 216.17 | Forced charging, CT search, AP compatibility | Release | 16.08.2024 |
 | 217.21 | Packets cannot be cut when fully charged. Determine the dod before searching for the CT channel. | Beta | 21.08.2024 |
-| 217.22 | 1. When all packages are fully charged, package cutting is not allowed. - 2. Before searching for the CT channel, if the current packet undervoltage or dod situation occurs, the CT channel cannot be searched for; there are two ways to relieve it: a. Exit the CT mode.b. Charge the device input until the dod is released. 217.22 - 3. Use mqtt high-frequency access to modify the correct channel voltage value.  | beta | 28.08.2024 |
-| 217.23 | Eliminate secondary overcharge protection detection | beta    | 03.09.2024 |
-| 217.24 | Solved the problem that the output power is lower than the setting according to customer feedback | beta     | 04.09.2024 |
+| 217.22 | 1. When all packages are fully charged, package cutting is not allowed. - 2. Before searching for the CT channel, if the current packet undervoltage or dod situation occurs, the CT channel cannot be searched for; there are two ways to relieve it: a. Exit the CT mode.b. Charge the device input until the dod is released. - 3. Use mqtt high-frequency access to modify the correct channel voltage value.  | Beta | 28.08.2024 |
+| 217.23 | Eliminate secondary overcharge protection detection | Beta    | 03.09.2024 |
+| 217.24 | Solved the problem that the output power is lower than the setting according to customer feedback | Beta     | 04.09.2024 |
+| 217.25 | Set single-channel output when power is less than half of the rated power of the micro-inverter | Beta | 06.09.2024 |
+| | | | |
