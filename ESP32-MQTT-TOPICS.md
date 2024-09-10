@@ -1,7 +1,7 @@
 |topic| type |notes | HW 1 | HW 1.2 |
 |-----|------|------|------|--------|
-|b2500/1/battery/discharge_threshold|number|lesen der Entladeschwelle|X|X|
-|b2500/1/battery/discharge_threshold/set|number|schreiben der Entladeschwelle|X|-|
+|b2500/1/battery/discharge_treshold|number|lesen der Entladeschwelle|X|X|
+|b2500/1/battery/discharge_treshold/set|number|schreiben der Entladeschwelle|X|-|
 |b2500/1/battery/dod|number|Entladetiefe|X|X|
 |b2500/1/battery/dod/set|number|setzen der Entladetiefe|X|X|
 |b2500/1/battery/remaining_capacity|number|Kapazität in Wh|X|X|
