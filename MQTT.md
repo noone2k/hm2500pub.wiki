@@ -173,9 +173,9 @@ notes:
 | l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
 | | | | | |
 | ws |      | unknown ( wifi signal ? )| new compared to cd=01 | 216.17 |
-| r3 |      | unknown               | new compared to cd=01 | 216.17 |
-| r4 |      | unknown               | new compared to cd=01 | 216.17 |
-| r5 |      | unknown               | new compared to cd=01 | 216.17 |
+| r3 |      | SSR1 (43h)            | new compared to cd=01 | 216.17 |
+| r4 |      | SSR2 (44h)            | new compared to cd=01 | 216.17 |
+| r5 |      | SSR3 (45h)            | new compared to cd=01 | 216.17 |
 
 **Befehl cd=16** Status 2 ( similar cd=01 - split into 15/16 )
 > p1=1,p2=1,m1=31257,m2=31257,w1=41,w2=43,e1=0,e2=0,o1=0,o2=0,i1=182,i2=182,g1=0,g2=0,sg=0,sp=80,st=0
