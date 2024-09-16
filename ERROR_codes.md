@@ -7,16 +7,19 @@ wenn die uhrzeit im gerät richtig gestellt ist ;)
 
 
 breakdown per line: <byte 0 errorcode><byte 1-4 ~ epoche><byte 5-7 data>
+
 example answer ( shortened ):
+
 00
-4e 0000000c 00000001    - 78
-5c 0000000d 00220000    - 92
-21 66e78a13 00000020    - 33
-00 00000000 00000000    -
-21 00000029 00000020    - 33
-00 00000000 00000000    -
-4e 00000010 00000001    - 78
-21 66e78a87 00000020    - 33
+- 4e 0000000c 00000001    - 78 epoche 00000001
+- 5c 0000000d 00220000    - 92 epoche 00220000
+- 21 66e78a13 00000020    - 33 epoche 00000020
+- 00 00000000 00000000    - 00 epoche 00000000
+- 21 00000029 00000020    - 33 epoche 00000020
+- 00 00000000 00000000    - 00 epoche 00000000
+- 4e 00000010 00000001    - 78 epoche 00000001
+- 21 66e78a87 00000020    - 33 epoche 00000020
+
 
 die data-section enthält zusätzliche infos.
 bei einigen ist sofort ersichtlich, was sie bedeuten ( f.ex. over-/undervoltage ),
