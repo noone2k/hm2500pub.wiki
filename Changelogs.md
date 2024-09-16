@@ -2,11 +2,11 @@
 
 | FW  | Notes                | Type    | Released |
 |-----|----------------------|---------|----------|
-| 123 | Auslieferungsversion | Release |          |
-| 124 | 2nd Charge           | Release |          |
+| 123 | Auslieferungsversion - 1st Batch | Release |          |
+| 124 | Auslieferungsversion - 2nd Batch | Release |          |
 | 131 | Only upgrade with independent boot between v131 and v132 | Release       |          |
-| 132¹ | Only upgrade to v123 version                     | Release |          |
-| 132¹ | v124 or above upgraded version                     | Release |          |
+| 132¹ | Only for v123 version upgrade ( Batch 1 - Bootloader ) | Release |          |
+| 132¹ | v124 or above upgraded version ( Batch 2 ) | Release |          |
 | 135 | New certificate, 0 degree pass-through | Release        |  18.3.2024        |
 | 137 | Switch delay | Release | 23.04.2024 |
 | 138 | Parallel communication ( MQTT ) | Release | 13.05.2024 |
