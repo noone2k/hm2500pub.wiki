@@ -6,7 +6,7 @@ nützlich dabei wäre auf jedenfall,
 wenn die uhrzeit im gerät richtig gestellt ist ;)
 
 
-breakdown per line: <byte 0 errorcode><byte 1-4 ~ epoche><byte 5-7 data>
+breakdown per line: <byte 0 errorcode><byte 1-4 ~ epoche><byte 5-8 data>
 
 example answer ( shortened ):
 
