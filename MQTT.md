@@ -213,8 +213,8 @@ notes:
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
-| cf |      | unknown |                 |                 |
-| df |      | unknown |                 |                 |
+| cf |      | unknown | maybe in relation with calibrating |                 |
+| df |      | unknown | ^^                |                 |
 
 
 **Befehl cd=24** "Fire"-Schnittstelle

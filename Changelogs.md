@@ -12,8 +12,8 @@
 | 138 | Parallel communication ( MQTT ) | Release | 13.05.2024 |
 | 139 | Optimize discharge lithium protection | Beta | 07.06.2024 |
 | 140² | Push carefully to eliminate the short circuit | Beta | 12.06.2024 |
-| 141.5 | Parallel machine (MQTT) loss optimization, data upload | Beta | 23.08 |
-| 141.7³ | Based on 141.5 with short circuit protection turned off. | Beta | 23.08 |
+| 141.5 | Parallel machine (MQTT) loss optimization, data upload | Beta | 23.08.2024 |
+| 141.7³ | Based on 141.5 with short circuit protection turned off. | Beta | 23.08.2024 |
 | 141.11 | Optimized transparent transmission to discharge for 6 minutes, compatible with Deye relay | Release | 05.09.2024 |
 
 ¹ Die 132 gibt es in zwei Ausführungungen. Einmal von der 1.23 und von 124 ( Charge 1 und 2 - Bootloader dependant ? )
@@ -46,4 +46,5 @@
 | 217.23 | Eliminate secondary overcharge protection detection | Beta    | 03.09.2024 |
 | 217.24 | Solved the problem that the output power is lower than the setting according to customer feedback | Beta     | 04.09.2024 |
 | 217.25 | Set single-channel output when power is less than half of the rated power of the micro-inverter | Beta | 06.09.2024 |
-| | | | |
+| 219.1 | Only tests the OTA upgrade with power pack of 218.5 | Beta  | 25.09.2024 |
+

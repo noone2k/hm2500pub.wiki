@@ -26,46 +26,49 @@ bei einigen ist sofort ersichtlich, was sie bedeuten ( f.ex. over-/undervoltage 
 bei anderen könnten das counter sein oder noch zu definierende/unbekannte werte.
 
 
-|#   | diz | data/notes |
-|----|-----|-------|
-|#00|Device startup|0|
-|#12|Battery Overvoltage|3612|
-|#25|Watchdog reset|255|
-|#33|Lithium short circuit protection|32|
-|#35|Single battery overvoltage|3678|
-|#36|Single section undervoltage|2813|
-|#42|Register notification undervoltage|2|
-|#43|Under voltage condition enters sleep mode|40221|
-|#55|Start discharge learning|0|
-|#56|Start charging and learning|0|
-|#57|Interrupted discharge learning|143218302|
-|#61|Charging learning completed|160881828|
-|#63|Discharge opens and exits charging learning|68197488|
-|#64|Enter warehouse transportation mode|45108|
-|#74|MQTT open failed|-1|
-|#75|MQTT connection disconnected| seen: 0 - 2 - 3|
-|#76|MQTT reconnect| seen: 0 - 1 - 2|
-|#77|DOD stops discharging| seen: 0 - 5 - 10 |
-|#78|MQTT connection successful|1|
-|#79|¹ Bind monitor IP|1|
-|#79|¹ MQTT connection error|1|
-|#80|MQTT re upload|1|
-|#81|MQTT certificate deletion|1|
-|#82|MQTT upload successful|0|
-|#84|¹ HTTPGET error|0|
-|#84|¹ Output 1 abnormal|3|
-|#85|Output 2 abnormal|3|
-|#86|HTTP POST error|0|
-|#87|battery pack DOD parking|2|
-|#88|Battery Pack Switching|10010002|
-|#89|Output 1 channel abnormal|3|
-|#90|² Battery pack communication abnormality|10|
-|#90|² Output 2 channels abnormal|3|
-|#91|¹ Device restart|0|
-|#91|¹ HTTPPOST error|0|
-|#92|¹ Battery pack DOD parking| seen: 0 - 1 |
-|#92|¹ Operator 309 MOS|2228224|
-|#94|Battery pack switching|21000000|
+|#   | diz | data  |notes |
+|----|-----|-------|-----|
+|#00|Device startup|0| |
+|#12|Battery Overvoltage|3612| mV triggered - cell| 
+|#25|Watchdog reset|255| |
+|#33|Lithium short circuit protection|32| |
+|#35|Single battery overvoltage|3678| mV triggered - cell |
+|#36|Single section undervoltage|2813| mV triggered - cell |
+|#42|Register notification undervoltage|2| |
+|#43|Under voltage condition enters sleep mode|40221| mV triggered - batterypack |
+|#55|Start discharge learning|0| |
+|#56|Start charging and learning|0| |
+|#57|Interrupted discharge learning|143218302| ~ ah  ~ %1M*14 ~ Wh |
+|#61|Charging learning completed|160881828| ~ ah  ~ %1M*14 ~ Wh |
+|#62|Invalid learning data|113927880| ~ ah  ~ %1M*14 ~ Wh |
+|#63|Discharge opens and exits charging learning|68197488| ~ ah  ~ %1M*14 ~ Wh |
+|#64|Enter warehouse transportation mode|45108| |
+|#65|Wake up in warehouse transportation mode|0| |
+|#74|MQTT open failed|-1| |
+|#75|MQTT connection disconnected| seen: 0 - 2 - 3| |
+|#76|MQTT reconnect| seen: 0 - 1 - 2| |
+|#77|DOD stops discharging| seen: 0 - 5 - 10 | |
+|#78|MQTT connection successful|1| |
+|#79|¹ Bind monitor IP|1| |
+|#79|¹ MQTT connection error|1| |
+|#80|MQTT re upload|1| |
+|#81|MQTT certificate deletion|1| |
+|#82|MQTT upload successful|0| |
+|#84|¹ HTTPGET error|0| |
+|#84|¹ Output 1 abnormal|3| |
+|#85|Output 2 abnormal|3| |
+|#86|HTTP POST error|0| |
+|#87|battery pack DOD parking|2| |
+|#88|Battery Pack Switching|10010002| |
+|#89|Output 1 channel abnormal|3| |
+|#90|¹ Battery pack communication abnormality|10| |
+|#90|¹ Output 2 channels abnormal|3| |
+|#91|¹ Device restart|0| |
+|#91|¹ HTTPPOST error|0| |
+|#92|¹ Battery pack DOD parking| seen: 0 - 1 - 2 ( possible intern/extra1/extra2 ) | |
+|#92|¹ Operator 309 MOS|2228224| |
+|#94|Battery pack switching|21000000| |
+|#100|risk of backflow|194320| |
 
 
 notes: ¹ doubletten ... ggf. mal gegenchecken, ob diese fw-dependend oder geräte spezifisch sind ( ggf. ergibt sich der context auch einfach m.h. der data-section )
