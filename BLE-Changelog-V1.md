@@ -24,4 +24,4 @@
 **_notes_**
 
 * ¹ needs url to firmware-file
-* ² https://github.com/noone2k/hm2500pub/wiki/ERROR-codes
+* ² [Decoding Errorcodes](https://github.com/noone2k/hm2500pub/wiki/ERROR-codes)
