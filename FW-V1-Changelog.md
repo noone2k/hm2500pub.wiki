@@ -18,7 +18,7 @@
 |       |           |           |   0   = no ssl|
 |       |           |           |   1   = encryption|
 |       |           |           |   note: leaving user/passwd empty works ...|
-|       |  0x1e     |           |   unknown |
+|       |  0x1e     |           |   ~ error_log , prev 0x30 |
 | **1.38**|           |           | **RELEASE** |
 
 **_notes_**
