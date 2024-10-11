@@ -113,14 +113,14 @@ notes:
 | m1 | | uknown | | 218.5 |
 | m2 | | uknown | | 218.5 |
 | m3 | | uknown | | 218.5 |
-| d4 |      | Time4 start time               |                 | 218.5 |
-| d4 |      | Time4 start time               |                 | 218.5 |       
-| d4 |      | Time4 end time                 |                 | 218.5 |
-| d4 |      | Time4 output value             |                 | 218.5 |
-| d5 |      | Time5 start time               |                 | 218.5 |
-| d5 |      | Time5 start time               |                 | 218.5 |
-| d5 |      | Time5 end time                 |                 | 218.5 |
-| d5 |      | Time5 output value             |                 | 218.5 |
+| d4 |      | Time4 enable status            |                 | 218.5 |
+| e4 |      | Time4 start time               |                 | 218.5 |       
+| f4 |      | Time4 end time                 |                 | 218.5 |
+| h4 |      | Time4 output value             |                 | 218.5 |
+| d5 |      | Time5 enable status            |                 | 218.5 |
+| e5 |      | Time5 start time               |                 | 218.5 |
+| f5 |      | Time5 end time                 |                 | 218.5 |
+| h5 |      | Time5 output value             |                 | 218.5 |
 | | | | | |
 
 
@@ -128,8 +128,7 @@ notes:
 > a0=3366,a1=3366,a2=3366,a3=3367,a4=3367,a5=3366,a6=3367,a7=3366,a8=3367,a9=3367,aa=3367,ab=3367,ac=3367,ad=3367,ae=0,af=0,b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0,b7=0,b8=0,b9=0,ba=0,bb=0,bc=0,bd=0,be=0,bf=0,c0=0,c1=0,c2=0,c3=0,c4=0,c5=0,c6=0,c7=0,c8=0,c9=0,ca=0,cb=0,cc=0,cd=0,ce=0,cf=0
 
 **Befehl cd=14** ???
-> ds=0,ps=4,ch=255,as=0,e0=0,e1=0,op=80,cp=0,cr=0,c0=0,c1=0,c2=0
-  ds=0,ps=4,ch=255,as=0,e0=0,e1=0,op=80,cp=0,cr=0,c0=0,c1=0,c2=0,g1=0,g2=0
+> ds=0,ps=4,ch=255,as=0,e0=0,e1=0,op=80,cp=0,cr=0,c0=0,c1=0,c2=0,g1=0,g2=0
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
@@ -150,9 +149,7 @@ notes:
 
 
 **Befehl cd=15** Status 1 ( similar cd=01 - split into 15/16 )
-> pe=67,vv=216,sv=17,cs=0,cd=0,am=0,do=100,lv=0,cj=2,kn=1500,b1=0,b2=0,d1=0,e1=0:30,f1=6:30,h1=260,d2=0,e2=12:30,f2=20:30,h2=123,d3=0,e3=0:0,f3=24:0,h3=80,tl=27,th=27,tc=0,tf=0,fc=202310231502,id=5,a0=67,a1=0,a2=0,l0=2,l1=0,ws=-71,r3=0,r4=0,r5=131
-
-bc=985,bs=0,pt=1251,it=0,d4=0,e4=2:1,f4=15:12,h4=80,d5=0,e5=11:0,f5=11:28,h5=80
+> pe=67,vv=216,sv=17,cs=0,cd=0,am=0,do=100,lv=0,cj=2,kn=1500,b1=0,b2=0,d1=0,e1=0:30,f1=6:30,h1=260,d2=0,e2=12:30,f2=20:30,h2=123,d3=0,e3=0:0,f3=24:0,h3=80,tl=27,th=27,tc=0,tf=0,fc=202310231502,id=5,a0=67,a1=0,a2=0,l0=2,l1=0,ws=-71,r3=0,r4=0,r5=131,bc=985,bs=0,pt=1251,it=0,d4=0,e4=2:1,f4=15:12,h4=80,d5=0,e5=11:0,f5=11:28,h5=80
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
@@ -206,14 +203,14 @@ bc=985,bs=0,pt=1251,it=0,d4=0,e4=2:1,f4=15:12,h4=80,d5=0,e5=11:0,f5=11:28,h5=80
 | bs | | uknown | | 218.5 |         
 | bt | | uknown | | 218.5 |         
 | it | | uknown | | 218.5 | 
-| d4 |      | Time4 start time               |                 | 218.5 |
-| d4 |      | Time4 start time               |                 | 218.5 |
-| d4 |      | Time4 end time                 |                 | 218.5 |
-| d4 |      | Time4 output value             |                 | 218.5 |
-| d5 |      | Time5 start time               |                 | 218.5 | 
-| d5 |      | Time5 start time               |                 | 218.5 |
-| d5 |      | Time5 end time                 |                 | 218.5 |
-| d5 |      | Time5 output value             |                 | 218.5 |              
+| d4 |      | Time4 enable status            |                 | 218.5 |
+| e4 |      | Time4 start time               |                 | 218.5 |
+| f4 |      | Time4 end time                 |                 | 218.5 |
+| h4 |      | Time4 output value             |                 | 218.5 |
+| d5 |      | Time5 enable status            |                 | 218.5 | 
+| e5 |      | Time5 start time               |                 | 218.5 |
+| f5 |      | Time5 end time                 |                 | 218.5 |
+| h5 |      | Time5 output value             |                 | 218.5 |              
 
 **Befehl cd=16** Status 2 ( similar cd=01 - split into 15/16 )
 > p1=1,p2=1,m1=31257,m2=31257,w1=41,w2=43,e1=0,e2=0,o1=0,o2=0,i1=182,i2=182,g1=0,g2=0,sg=0,sp=80,st=0
