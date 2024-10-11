@@ -46,5 +46,4 @@
 | 217.23 | Eliminate secondary overcharge protection detection | Beta    | 03.09.2024 |
 | 217.24 | Solved the problem that the output power is lower than the setting according to customer feedback | Beta     | 04.09.2024 |
 | 217.25 | Set single-channel output when power is less than half of the rated power of the micro-inverter | Beta | 06.09.2024 |
-| 219.1 | Only tests the OTA upgrade with power pack of 218.5 | Beta  | 25.09.2024 |
-
+| 218.7  | 1. Change the output backflow judgment voltage from 16V to 30V 2. Increase the time period to 5 segments 3. Support OTA upgrade with power supply package | Release | 11.10.2024 |
