@@ -247,15 +247,15 @@ notes:
 | c3 | | unknown | | 218.5 |
 | c4 | | unknown | | 218.5 |
 | ps | | unknown | | 218.5 |
-| bb | | unknown | | 218.5 |
-| bv | | unknown | | 218.5 |
-| bc | | unknown | | 218.5 |
-| sb | | unknown | | 218.5 |
-| sv | | unknown | | 218.5 |
-| sc | | unknown | | 218.5 |
-| lb | | unknown | | 218.5 |
-| lv | | unknown | | 218.5 |
-| lc | | unknown | | 218.5 |
+| bb | | Batteriepack intern - Power | | 218.5 |
+| bv | | Batteriepack intern - Voltage | | 218.5 |
+| bc | | Batteriepack intern - Current | | 218.5 |
+| sb | | Batteriepack Extra1 - Power | | 218.5 |
+| sv | | Batteriepack Extra1 - Voltage | | 218.5 |
+| sc | | Batteriepack Extra1 - Current | | 218.5 |
+| lb | | Batteriepack Extra2 - Power | | 218.5 |
+| lv | | Batteriepack Extra2 - Voltage | | 218.5 |
+| lc | | Batteriepack Extra2 - Current | | 218.5 |
 
 
 **Befehl cd=21** ???
@@ -263,8 +263,8 @@ notes:
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
-| cf |      | unknown | maybe in relation with calibrating |                 |
-| df |      | unknown | ^^                |                 |
+| cf |      |  Charge  |              | |
+| df |      |  Discharge                |                 | |
 
 
 **Befehl cd=24** "Fire"-Schnittstelle
