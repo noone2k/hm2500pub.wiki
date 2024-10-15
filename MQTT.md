@@ -323,3 +323,8 @@ notes:
 
 
 **Befehl cd=30** Fehlercodes
+
+Hilfe bei der Interpretation der Daten findest du hier:
+https://github.com/noone2k/hm2500pub/wiki/ERROR-codes
+
+Eine etwas aktuellere/komplettere Liste, getrennt nach V1/V2, findest du im git im Ordner "config".
