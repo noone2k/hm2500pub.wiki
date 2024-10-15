@@ -13,6 +13,9 @@ Um die Einrichtung per App zu aktivieren:
 - Anschließend kannst du in deiner APP ( PowerZero / Marstek ) deinen MQTT Broker eingeben.
 - Zusätzlich wird dir die offizielle Dokumentation in der APP angeboten.
 
+**Hinweis**: Nach Aktivierung und Einrichtung deines lokalen MQTT hat der Support keine Möglichkeit mehr dir Unterstützung anzubieten,
+da sie dann nicht mehr auf deine Speicher zugreifen können.
+
 
 2. per BLE
 
