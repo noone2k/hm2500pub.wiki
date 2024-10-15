@@ -29,6 +29,14 @@ Die Optionen zur Einrichtung und Ansehen der Dokumentation in der APP werden dan
 
 **Hinweis**: Nach Aktivierung und Einrichtung deines lokalen MQTT hat der Support keine Möglichkeit mehr, dir Unterstützung anzubieten,
 da sie dann nicht mehr auf deine Speicher zugreifen können.
+Auch ist die Cloudsteuerung damit nicht mehr möglich.
+
+# Zurücksetzen
+
+Du hast die Möglichkeit den Urspünglichen MQTT Server für die Cloudanbindung einzustellen.
+Dazu musst du in der APP auf MQTT RESET klicken ODER den BLE Befehl 0x21 senden ...
+Alternativ kannst du das Gerät auch komplett resetten ...
+
 
 # Nutzung
 
