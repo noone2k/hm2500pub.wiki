@@ -2,6 +2,26 @@
 
 Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Aufrufe über euren eigenen MQTT-Server auszuführen.
 
+# Einrichtung
+Zur Einrichtung des lokalen internen MQTT gibt es zwei Wege:
+
+1. Per App
+
+Um die Einrichtung per App zu aktivieren: sry. text missing ...
+
+
+2. per BLE
+
+Bei Einrichtung per BLE ist KEINE Aktivierung notwendig.
+
+```
+= 0x20  set own MQTT
+    0|1<.,.>HOST<.,.>PORT<.,.>USER<.,.>PASSWD<.,.>
+    0   = no ssl
+    1   = encryption
+    note: leaving user/passwd empty works ...
+```
+
 
 
 # Befehle
