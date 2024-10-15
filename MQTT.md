@@ -10,7 +10,7 @@ Zur Einrichtung des lokalen internen MQTT gibt es zwei Wege:
 Um die Einrichtung per App zu aktivieren: 
 - gehe auf [Energy Management System](https://eu.hamedata.com/app/AfterSales/login.html) und logge dich mit deinen Daten deiner App ein.
 - Aktiviere dort MQTT.
-- Anschließend kannst du in deiner APP ( PowerZero / Marstek ) deinen MQTT Broker einzugeben.
+- Anschließend kannst du in deiner APP ( PowerZero / Marstek ) deinen MQTT Broker eingeben.
 - Zusätzlich wird dir die offizielle Dokumentation in der APP angeboten.
 
 
