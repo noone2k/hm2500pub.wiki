@@ -17,6 +17,7 @@ Um die Einrichtung per App zu aktivieren:
 2. per BLE
 
 Bei Einrichtung per BLE ist KEINE Aktivierung notwendig.
+Die Optionen zur Einrichtung und Ansehen der Dokumentation in der APP werden dann jedoch nicht angezeigt.
 
 ```
 = 0x20  set own MQTT
