@@ -26,7 +26,10 @@ Bei Einrichtung per BLE ist KEINE Aktivierung notwendig.
     note: leaving user/passwd empty works ...
 ```
 
+# Nutzung
 
+- Topic für Befehle : hame_energy/$DEV_TYPE_1/App/$DEV_MAC_1/ctrl
+- Topic für Antworten hame_energy/$DEV_TYPE_1/device/$DEV_MAC_1/ctrl
 
 # Befehle
 
