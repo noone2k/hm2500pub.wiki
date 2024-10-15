@@ -30,7 +30,7 @@ Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Auf
 | cd=19 |      | DOD                           | ~ 05 - no flash | 214.13 |
 | cd=20 |      | Timer/Adaptive Mode           | ~ 07 - no flash | 214.13 |
 |       |      |                               |                 |                 |
-| cd=21 |      | Abfrage: ???                  |                 |  216.17 / 141.5 |
+| cd=21 |      | Abfrage: Kalibrationsdaten    |                 |  216.17 / 141.5 |
 | cd=22 |      | Befehl: ???                   |                 | V2 ?            |
 | cd=23 |      | Befehl: ???                   |                 | V2 ? |
 | cd=24 |      | Abfrage: "Fire"-Schnittstelle |                 | 216.17 |
@@ -105,14 +105,14 @@ notes:
 | c0 |      | unknown               |                 | 216.17 |
 | c1 |      | unknown               |                 | 216.17 |
 | | | | | |
-| bc | | uknown | | 218.5 |
-| bs | | uknown | | 218.5 |
-| bt | | uknown | | 218.5 |
-| it | | uknown | | 218.5 |
-| m0 | | uknown | | 218.5 |
-| m1 | | uknown | | 218.5 |
-| m2 | | uknown | | 218.5 |
-| m3 | | uknown | | 218.5 |
+| bc | | unknown | | 218.5 |
+| bs | | unknown | | 218.5 |
+| bt | | unknown | | 218.5 |
+| it | | unknown | | 218.5 |
+| m0 | | unknown | | 218.5 |
+| m1 | | unknown | | 218.5 |
+| m2 | | unknown | | 218.5 |
+| m3 | | unknown | | 218.5 |
 | d4 |      | Time4 enable status            |                 | 218.5 |
 | e4 |      | Time4 start time               |                 | 218.5 |       
 | f4 |      | Time4 end time                 |                 | 218.5 |
@@ -199,10 +199,10 @@ notes:
 | r4 |      | SSR2 (44h)            | new compared to cd=01 | 216.17 |
 | r5 |      | SSR3 (45h)            | new compared to cd=01 | 216.17 |
 | | | | | |
-| bc | | uknown | | 218.5 |         
-| bs | | uknown | | 218.5 |         
-| bt | | uknown | | 218.5 |         
-| it | | uknown | | 218.5 | 
+| bc | | unknown | | 218.5 |         
+| bs | | unknown | | 218.5 |         
+| bt | | unknown | | 218.5 |         
+| it | | unknown | | 218.5 | 
 | d4 |      | Time4 enable status            |                 | 218.5 |
 | e4 |      | Time4 start time               |                 | 218.5 |
 | f4 |      | Time4 end time                 |                 | 218.5 |
@@ -258,13 +258,13 @@ notes:
 | lc | | Batteriepack Extra2 - Current | | 218.5 |
 
 
-**Befehl cd=21** ???
+**Befehl cd=21** Kalibrationsdaten
 > cf=158108208,df=156983043
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
-| cf |      |  Charge  |              | |
-| df |      |  Discharge                |                 | |
+| cf |      |  Charge       | µAh      | |
+| df |      |  Discharge    | µAh      | |
 
 
 **Befehl cd=24** "Fire"-Schnittstelle
