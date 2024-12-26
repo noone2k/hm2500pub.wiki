@@ -74,8 +74,8 @@ $DEV_MAC ist deine BLE-Macadresse
 | cd=20 |      | Timer/Adaptive Mode           | ~ 07 - no flash | 214.13 |
 |       |      |                               |                 |                 |
 | cd=21 |      | Abfrage: Kalibrationsdaten    |                 |  216.17 / 141.5 |
-| cd=22 |      | Befehl: ???                   |                 | V2 ?            |
-| cd=23 |      | Befehl: ???                   |                 | V2 ? |
+| cd=22 |      | Befehl: Set Adaptive Channel  |                 | V2 ?            |
+| cd=23 |      | Befehl: Setze Microinverter   |                 | V2 ? |
 | cd=24 |      | Abfrage: "Fire"-Schnittstelle |                 | 216.17 |
 |       |      |                               |                 |                 |
 | cd=25 |      | Unknown                       |                 | 218.5           |
