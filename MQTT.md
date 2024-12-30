@@ -263,8 +263,8 @@ notes:
 | p1 |      | Solar input status 1               | 0 = off / 1 = on / 2 = transparent |                 |
 | p2 |      | Solar input status 2               | ^^                |                 |
 | | | | | |
-| m1 |      | unknown               | new compared to cd=01 |                 |
-| m2 |      | unknown               | new compared to cd=01                 |                 |
+| m1 |      | Solar input Voltage 1 | new compared to cd=01 |                 |
+| m2 |      | Solar input Voltage 2 | new compared to cd=01                 |                 |
 | | | | | |
 | w1 |      | Solar input power 1               |                 |                 |
 | w2 |      | Solar input power 2               |                 |                 |
