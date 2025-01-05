@@ -1,5 +1,7 @@
-
 # Teardown
+
+**GANZ WICHTIGER HINWEIS: Ab hier sollte jeder mit einer gewissen Sorgfalt und Achtsamkeit weitermachen. Suche noch für die Zukunft nen passenden Spruch ... Aber Grob: Ich übernehme keine Haftung für Schäden, unsachgemäße Nutzung (bspw. lecken an litzen :grin:)  höher Ströme können gefährlich sein**
+
 
 **Top-Deckel / Schaltung**
 
@@ -9,7 +11,7 @@
 | Vorsicht beim Anheben des Top-Konstruktion. Hier kann man leicht das Kabel zum FC41D abrupfen. | ![Alt-Text](img/20250103_191403.jpg){width=300}                                            |     |
 | Einfach mit nem kleinen Schraubendreher entfernen ( leicht geklebt )                           | ![Alt-Text](img/20250103_191441.jpg){width=300}                                            |     |
 | Und beispielsweise so platzieren, das da nichts grossartig passieren kann.Meine Lieblingsstelle :D ... Aber Achtung hier wieder beim Zusammenbau.| ![Alt-Text](img/20250103_191528.jpg){width=300}|     |
-| Nun vorsichtig alle Schrauben lösen und die Kabel entfernen. | ![Alt-Text](img/20250103_191543.jpg){width=300}|  |
+| Nun vorsichtig alle Schrauben lösen,die Kabel entfernen und vor ungewollten Kontakten absichern. | ![Alt-Text](img/20250103_191543.jpg){width=300}|  |
 | Et Voila ... | ![Alt-Text](img/20250104_155104.jpg){width=300}|   |
 
 
