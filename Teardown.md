@@ -4,7 +4,7 @@
 
 **Und weise ich nochmals auf die Garantiebedingungen hin, bevor man Modifikationen selbst vornimmt.**
 
-*es handelt sich hierbei um ein V2 Gerät ... Der Ablauf ist mit dem V1 identisch, nur das es keine externe Antenne gibt, auf die maqn achten sollte. ( Bilder 2-4 )*
+*es handelt sich hierbei um ein V2 Gerät ... Der Ablauf ist mit dem V1 identisch, nur das es keine externe Antenne gibt, auf die man achten sollte. ( Bilder 2-4 )*
 
 
 **Top-Deckel / Schaltung**
