@@ -28,7 +28,7 @@
 | Hier den IP-Nupsi entfernen | ![Alt-Text](img/20250104_164118.jpg){width=300}|     |
 | zweiter IP-Nupsi ...                                                         | ![Alt-Text](img/20250104_164158.jpg){width=300}|     |
 | Hoffentlich zu erkennen: freigelegte Schraube, nach entfernen der Nubsies ...| ![Alt-Text](img/20250104_164323.jpg){width=300}|     |
-| Hier ggf. noch ein PIC reinsetzen, vom den Zwischenstück und deren Einzelteile ... Wenn ich denn den zweiten auseinandernehme und nicht vergesse da ein paar pics zu machen | Hier fehlt dann auch noch ein PIC.||
+| Zwischenstück | ![Alt-Text](img/20250105_214818.jpg){width=300}||
 
 
 **Bottom**
@@ -39,6 +39,6 @@
 |--------------------------------------------------------------------------|--------------------------------------------|----|
 | wie auch immer, ringsherum mit nem Schraubendreher, Plektrum .. was halt passend da rumliegt ;) | ![Alt-Text](img/20250104_180508.jpg){width=300}|     |
 | Anschließend die Schrauben entfernen                                     | ![Alt-Text](img/20250104_180534.jpg){width=300}|    |
-| Wieder zurückdrehen und die letzten Schrauben vom Batteriepack entfernen.| Hier fehlt dann auch noch ein PIC. | |
+| Wieder zurückdrehen und die letzten Schrauben vom Batteriepack entfernen.| ![Alt-Text](img/20250105_214950.jpg){width=300}| |
 | Das Batteriepack ist dann "leicht" rauszuheben. | ![Alt-Text](img/20250104_181424.jpg){width=300}|     |
 | Und zuletzt nochmal in ganzer Pracht ...                                 | ![Alt-Text](img/20250104_181457.jpg){width=300}|    |
