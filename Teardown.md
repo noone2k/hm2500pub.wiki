@@ -2,6 +2,8 @@
 
 **GANZ WICHTIGER HINWEIS: Ab hier sollte jeder mit einer gewissen Sorgfalt und Achtsamkeit weitermachen. Suche noch für die Zukunft nen passenden Spruch ... Aber Grob: Ich übernehme keine Haftung für Schäden, unsachgemäße Nutzung (bspw. lecken an litzen :grin:)  höher Ströme können gefährlich sein**
 
+**Und weise ich nochmals auf die Garantiebedingungen hin, bevor man Modifikationen selbst vornimmt.**
+
 
 **Top-Deckel / Schaltung**
 
