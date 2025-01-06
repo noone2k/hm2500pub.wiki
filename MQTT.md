@@ -91,81 +91,86 @@ notes:
 
 **Befehl cd=01** Status
 
-| cmd   | parm | diz                           | notes           | HW/FW ¹         |
-|-------|------|-------------------------------|-----------------|-----------------|
-| p1 |      | Solar input status 1               |                 |                 |
-| p2 |      | Solar input status 2               |                 |                 |
-| w1 |      | Solar input power 1               |                 |                 |
-| w2 |      | Solar input power 2               |                 |                 |
-| pe |      | Battery percentage               |                 |                 |
-| vv |      | Device version number               |                 |                 |
-| sv |      | Device Subversion number               |                 | 215.3 |
-| cs |      | Charging settings               |                 |                 |
-| cd |      | Discharge settings               |                 |                 |
-| am |      | AM               |                 |                 |
-| o1 |      | Output State 1               |                 |                 |
-| o2 |      | Output State 2               |                 |                 |
-| do |      | dod discharge depth               |                 |                 |
-| lv |      | Battery output threshold               |                 |                 |
-| cj |      | Scene               |                 |                 |
-| kn |      | Battery capacity               |                 |                 |
-| g1 |      | Output power 1               |                 |                 |
-| g2 |      | Output power 2               |                 |                 |
-| b1 |      | power pack 1 connected               |                 |                 |
-| b2 |      | power pack 2 connected             |                 |                 |
-| md |      | Discharge setting mode               |                 |                 |
-| | | | | |
-| d1 |      | Time1 enable status               |                 |                 |
-| e1 |      | Time1 start time               |                 |                 |
-| f1 |      | Time1 end time               |                 |                 |
-| h1 |      | Time1 output value               |                 |                 |
-| d2 |      | Time2 enable status               |                 |                 |
-| e2 |      | Time2 start time               |                 |                 |
-| f2 |      | Time2 end time               |                 |                 |
-| h2 |      | Time2 output value               |                 |                 |
-| d3 |      | Time3 enable status               |                 |                 |
-| e3 |      | Time3 start time               |                 |                 |
-| f3 |      | Time3 end time               |                 |                 |
-| h3 |      | Time3 output value               |                 |                 |
-| | | | | |
-| sg |      | sensor connected               |                 |                 |
-| sp |      | Automatic power size of the monitor |                 |                 |
-| st |      | The power transmitted by the monitor |                 |                 |
-| | | | | |
-| tl |      | Minimum temperature of battery cells |                 |                 |
-| th |      | Maximum temperature of battery cells |                 |                 |
-| tc |      | Charging temperature alarm |                 |                 |
-| tf |      | Discharge temperature alarm |                 |                 |
-| ts |      | Signal WiFi signal detection |                 |                 |
-| fc |      | Chip fc4 version number |                 |                 |
-| id |      | Device ID |                 |212.17 |
-| a0 |      | Host battery capacity |                 | 212.17 |
-| a1 |      | Extra 1 battery capacity |                 | 212.17 |
-| a2 |      | Extra 1 battery capacity |                 | 212.17 |
-| l0 |      | Host battery sign position |                 | 212.17 |
-| l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
-| | | | | |
-| c0 |      | unknown               |                 | 216.17 |
-| c1 |      | unknown               |                 | 216.17 |
-| | | | | |
-| bc | | unknown | | 218.5 |
-| bs | | unknown | | 218.5 |
-| bt | | unknown | | 218.5 |
-| it | | unknown | | 218.5 |
-| m0 | | unknown | | 218.5 |
-| m1 | | unknown | | 218.5 |
-| m2 | | unknown | | 218.5 |
-| m3 | | unknown | | 218.5 |
-| d4 |      | Time4 enable status            |                 | 218.5 |
-| e4 |      | Time4 start time               |                 | 218.5 |       
-| f4 |      | Time4 end time                 |                 | 218.5 |
-| h4 |      | Time4 output value             |                 | 218.5 |
-| d5 |      | Time5 enable status            |                 | 218.5 |
-| e5 |      | Time5 start time               |                 | 218.5 |
-| f5 |      | Time5 end time                 |                 | 218.5 |
-| h5 |      | Time5 output value             |                 | 218.5 |
-| | | | | |
+Die Antworten kamen bei mir in FW 220.12 in dieser Reihenfolge an (index), falls jemand die Daten per Array auslesen möchte.
 
+| index | cmd   | parm | diz                           | notes           | HW/FW ¹         |
+|-------|-------|------|-------------------------------|-----------------|-----------------|
+| [0] | p1 |      | Solar input status 1               |                 |                 |
+| [1] | p2 |      | Solar input status 2               |                 |                 |
+| [2] | w1 |      | Solar input power 1               |                 |                 |
+| [3] | w2 |      | Solar input power 2               |                 |                 |
+| [4] | pe |      | Battery percentage               |                 |                 |
+| [5] | vv |      | Device version number               |                 |                 |
+| [6] | sv |      | Device Subversion number               |                 | 215.3 |
+| [7] | cs |      | Charging settings               |                 |                 |
+| [8] | cd |      | Discharge settings               |                 |                 |
+| [9] | am |      | AM               |                 |                 |
+| [10] | o1 |      | Output State 1               |                 |                 |
+| [11] | o2 |      | Output State 2               |                 |                 |
+| [12] | do |      | dod discharge depth               |                 |                 |
+| [13] | lv |      | Battery output threshold               |                 |                 |
+| [14] | cj |      | Scene               |                 |                 |
+| [15] | kn |      | Battery capacity               |                 |                 |
+| [16] | g1 |      | Output power 1               |                 |                 |
+| [17] | g2 |      | Output power 2               |                 |                 |
+| [18] | b1 |      | power pack 1 connected               |                 |                 |
+| [19] | b2 |      | power pack 2 connected             |                 |                 |
+| [20] | md |      | Discharge setting mode               |                 |                 |
+| | | | | | |
+| [21] | d1 |      | Time1 enable status               |                 |                 |
+| [22] | e1 |      | Time1 start time               |                 |                 |
+| [23] | f1 |      | Time1 end time               |                 |                 |
+| [24] | h1 |      | Time1 output value               |                 |                 |
+| [25] | d2 |      | Time2 enable status               |                 |                 |
+| [26] | e2 |      | Time2 start time               |                 |                 |
+| [27] | f2 |      | Time2 end time               |                 |                 |
+| [28] | h2 |      | Time2 output value               |                 |                 |
+| [29] | d3 |      | Time3 enable status               |                 |                 |
+| [30] | e3 |      | Time3 start time               |                 |                 |
+| [31] | f3 |      | Time3 end time               |                 |                 |
+| [32] | h3 |      | Time3 output value               |                 |                 |
+| | | | | | |
+| [33] | sg |      | sensor connected               |                 |                 |
+| [34] | sp |      | Automatic power size of the monitor |                 |                 |
+| [35] | st |      | The power transmitted by the monitor |                 |                 |
+| | | | | | |
+| [36] | tl |      | Minimum temperature of battery cells |                 |                 |
+| [37] | th |      | Maximum temperature of battery cells |                 |                 |
+| [38] | tc |      | Charging temperature alarm |                 |                 |
+| [39] | tf |      | Discharge temperature alarm |                 |                 |
+| [--] | ts |      | Signal WiFi signal detection | im Antwort-String nicht enthalten | 220.12 |
+| [40] | fc |      | Chip fc4 version number |                 |                 |
+| [41] | id |      | Device ID |                 |212.17 |
+| [42] | a0 |      | Host battery capacity |                 | 212.17 |
+| [43] | a1 |      | Extra 1 battery capacity |                 | 212.17 |
+| [44] | a2 |      | Extra 1 battery capacity |                 | 212.17 |
+| [45] | l0 |      | Host battery sign position |                 | 212.17 |
+| [46] | l1 |      | Extra 1 and extra 2 battery sign position |                 | 212.17 |
+| | | | | | |
+| [47] | c0 |      | Current channel connected to CTCH               |                 | 216.17 |
+| [48] | c1 |      | Current status of host CT               |                 | 216.17 |
+| | | | | | |
+| [49] | bc |      | Daily total battery charging power | | 218.5 |
+| [50] | bs |      | Daily total battery discharging power | | 218.5 |
+| [51] | pt |      | Daily total photovoltaic charging power | | 218.5 |
+| [52] | it |      | Daily micro reverse output total power | | 218.5 |
+| [53] | m0 |      | Power collected by the first acquisition clip of CT001 | | 218.5 |
+| [54] | m1 |      | Power collected by the second acquisition clip of CT001 | | 218.5 |
+| [55] | m2 |      | Power collected by the third acquisition clip of CT001 | | 218.5 |
+| [56] | m3 |      | Micro Inverter current real-time power | | 218.5 |
+| | | | | | |
+| [57] | d4 |      | Time4 enable status            |                 | 218.5 |
+| [58] | e4 |      | Time4 start time               |                 | 218.5 |       
+| [59] | f4 |      | Time4 end time                 |                 | 218.5 |
+| [60] | h4 |      | Time4 output value             |                 | 218.5 |
+| [61] | d5 |      | Time5 enable status            |                 | 218.5 |
+| [62] | e5 |      | Time5 start time               |                 | 218.5 |
+| [63] | f5 |      | Time5 end time                 |                 | 218.5 |
+| [64] | h5 |      | Time5 output value             |                 | 218.5 |
+| | | | | | |
+| [65] | lmo |	    | unknown                        | z.B.: 1476 | 220.12? |
+| [66] | lmi |	    | unknown                        | z.B.: 666 | 220.12? |
+| [67] | lmf |	    | unknown                        | z.B.: 0 | 220.12? |
 
 **Befehl cd=13** Zellinfos
 > a0=3366,a1=3366,a2=3366,a3=3367,a4=3367,a5=3366,a6=3367,a7=3366,a8=3367,a9=3367,aa=3367,ab=3367,ac=3367,ad=3367,ae=0,af=0,b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0,b7=0,b8=0,b9=0,ba=0,bb=0,bc=0,bd=0,be=0,bf=0,c0=0,c1=0,c2=0,c3=0,c4=0,c5=0,c6=0,c7=0,c8=0,c9=0,ca=0,cb=0,cc=0,cd=0,ce=0,cf=0
