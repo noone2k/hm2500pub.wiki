@@ -42,7 +42,7 @@ Alternativ kannst du das Gerät auch komplett resetten ...
 
 $DEV_TYPE entspricht deinem Geräte-Type, bspw. HMB-1 oder HMA-4
 
-$DEV_MAC ist deine BLE-Macadresse 
+$DEV_MAC ist deine BLE-Macadresse (wie in der Powerzero- oder Marstek-App angezeigt (12stellig ohne Trennzeichen))
 
 - Topic für Befehle : hame_energy/$DEV_TYPE/App/$DEV_MAC/ctrl
 - Topic für Antworten hame_energy/$DEV_TYPE/device/$DEV_MAC/ctrl
