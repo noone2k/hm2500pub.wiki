@@ -1,6 +1,12 @@
 sammlung verschiedener error codes ...
 abfragbar per ble ( 0x30 ) und mqtt ( cd=30 )
 
+**aktuellere liste im git:**
+- https://github.com/noone2k/hm2500pub/blob/master/config/b2500-v1-errorcodes.h
+- https://github.com/noone2k/hm2500pub/blob/master/config/b2500-v2-errorcodes.h
+
+
+
 kann man vergleichen mit einem einfachen, aber hilfreichen, syslog.
 nützlich dabei wäre auf jedenfall,
 wenn die uhrzeit im gerät richtig gestellt ist ;)
