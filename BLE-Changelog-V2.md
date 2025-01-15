@@ -8,7 +8,7 @@
 | **212.18**| | | **RELEASE** | 
 |         |0x21     | 0x0   | reset to original mqtt ( amazon/hametech - app/remote ) |
 | **216.18**    |       |         | **Release** |
-|           |0x2a   | 0x01    | ??? |
+|           |0x2a   | 0x00/0x01/0x02/0xFF   | Set Adaptive Channel ??? |
 |           |0x2b   | 0x01    | ??? |
 |           |0x2c   | ???     | ??? |
 |           |||
