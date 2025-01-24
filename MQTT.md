@@ -172,7 +172,8 @@ Die Antworten kamen bei mir in FW 220.12 in dieser Reihenfolge an (index), falls
 | [65] | lmo |	    | unknown                        | z.B.: 1476 | 220.12? |
 | [66] | lmi |	    | unknown                        | z.B.: 666 | 220.12? |
 | [67] | lmf |	    | unknown                        | z.B.: 0 | 220.12? |
-| [68] | uv |	    | unknown                        | z.B.: 107 | 224.3 |
+| | | | | | |
+| [68] | uv |	    | Bootloader Version             | 107 | 224.3 |
 
 **Befehl cd=13** Zellinfos
 > a0=3366,a1=3366,a2=3366,a3=3367,a4=3367,a5=3366,a6=3367,a7=3366,a8=3367,a9=3367,aa=3367,ab=3367,ac=3367,ad=3367,ae=0,af=0,b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0,b7=0,b8=0,b9=0,ba=0,bb=0,bc=0,bd=0,be=0,bf=0,c0=0,c1=0,c2=0,c3=0,c4=0,c5=0,c6=0,c7=0,c8=0,c9=0,ca=0,cb=0,cc=0,cd=0,ce=0,cf=0
