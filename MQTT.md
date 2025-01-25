@@ -345,7 +345,6 @@ Eine etwas aktuellere/komplettere Liste, getrennt nach V1/V2, findest du im git 
 
 `meter` wie folgt:
 - `meter=0`: CT001
-- `meter=0`: CT001
 - `meter=1`: Shelly Pro 3EM
 - `meter=3`: CT002
 - `meter=4`: CT003
