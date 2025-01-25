@@ -80,8 +80,9 @@ $DEV_MAC ist deine BLE-Macadresse (wie in der Powerzero- oder Marstek-App angeze
 |       |      |                               |                 |                 |
 | cd=25 |      | Unknown                       |                 | 218.5           |
 |       |      |                               |                 |                 |
+| cd=26 |      | Abfrage: ???                  |                 | 224.3           |
 | cd=27 |      | Set Smartmeter                |                 | 224.3           |
-| cd=28 |      | Get Smartmeter                |                 | 224.3           |
+| cd=28 |      | Abfrage: Smartmeter           |                 | 224.3           |
 |       |      |                               |                 |                 |
 | cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
 
