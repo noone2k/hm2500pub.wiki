@@ -173,9 +173,9 @@ Die Antworten kamen bei mir in FW 220.12 in dieser Reihenfolge an (index), falls
 | [63] | f5 |      | Time5 end time                 |                 | 218.5 |
 | [64] | h5 |      | Time5 output value             |                 | 218.5 |
 | | | | | | |
-| [65] | lmo |	    | unknown                        | z.B.: 1476 | 220.12? |
-| [66] | lmi |	    | unknown                        | z.B.: 666 | 220.12? |
-| [67] | lmf |	    | unknown                        | z.B.: 0 | 220.12? |
+| [65] | lmo |	    | Rated output power of device output | z.B.: 1476 | 220.12? |
+| [66] | lmi |	    | Rated input power of device input | z.B.: 666 | 220.12? |
+| [67] | lmf |	    | Limiting (including input and output restrictions) | z.B.: 0 | 220.12? |
 | | | | | | |
 | [68] | uv |	    | Bootloader Version             | 107 | 224.3 |
 
