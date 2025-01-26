@@ -1,4 +1,6 @@
-# Shopping / Aftermarket Usage
+# Aftermarket Usage / Shopping
+
+# Das File ist unvollständig und einfach durchgerutscht ... lass ich aber hier, vllt. vergess ich das dann nicht so schnell :grin: 
 
 **Hier mal eine Liste mit nützlichen Links zu Bauteilen/Ersatzteilen.**
 
