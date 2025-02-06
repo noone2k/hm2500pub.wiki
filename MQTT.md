@@ -47,6 +47,8 @@ $DEV_MAC ist deine BLE-Macadresse (wie in der Powerzero- oder Marstek-App angeze
 - Topic für Befehle : hame_energy/$DEV_TYPE/App/$DEV_MAC/ctrl
 - Topic für Antworten hame_energy/$DEV_TYPE/device/$DEV_MAC/ctrl
 
+**Beispiel-Scripte für HA/OH/bash findest du im GIT: [GIT - MQTT](https://github.com/noone2k/hm2500pub/tree/master/mqtt)**
+
 # Befehle
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
