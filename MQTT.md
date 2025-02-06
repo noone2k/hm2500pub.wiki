@@ -96,7 +96,7 @@ notes:
 **Befehl cd=01** Status
 > p1=1,p2=0,w1=89,w2=0,pe=38,vv=224,sv=3,cs=1,cd=0,am=0,o1=0,o2=0,do=100,lv=0,cj=2,kn=851,g1=0,g2=0,b1=0,b2=0,md=0,d1=0,e1=5:50,f1=23:40,h1=100,d2=0,e2=0:0,f2=18:40,h2=600,d3=0,e3=0:0,f3=24:0,h3=110,sg=0,sp=80,st=0,tl=21,th=22,tc=0,tf=0,fc=202310231502,id=5,a0=38,a1=0,a2=0,l0=2,l1=0,c0=0,c1=4,bc=323,bs=55,pt=361,it=50,m0=0,m1=0,m2=0,m3=0,d4=0,e4=8:0,f4=15:40,h4=500,d5=0,e5=4:0,f5=15:40,h5=700,lmo=1863,lmi=1346,lmf=0,uv=107
 
-Die Antworten kamen bei mir in FW 220.12 in dieser Reihenfolge an (index), falls jemand die Daten per Array auslesen möchte.
+`Bodo: Die Antworten kamen bei mir in FW 220.12 in dieser Reihenfolge an (index), falls jemand die Daten per Array auslesen möchte.`
 
 | index | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|-------|------|-------------------------------|-----------------|-----------------|
