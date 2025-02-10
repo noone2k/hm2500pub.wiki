@@ -343,6 +343,9 @@ https://github.com/noone2k/hm2500pub/wiki/ERROR-codes
 
 Eine etwas aktuellere/komplettere Liste, getrennt nach V1/V2, findest du im git im Ordner "config".
 
+Eine Beispielimplementierung ist u.a. in der Datei  "[b2500-ble-diag.yaml](https://github.com/noone2k/hm2500pub/blob/7b4239f488e36e6966dde19fc44db1897a61b0dc/config/b2500-ble-diag.yaml#L1166)
+
+
 **Befehl cd=27** Setze Smart Meter Type
 > cd=27,meter=0,mac=000000000000
 
