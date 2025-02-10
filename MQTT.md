@@ -116,7 +116,7 @@ notes:
 | [11] | o2 |      | Output State 2               |                 |                 |
 | [12] | do |      | dod discharge depth               |                 |                 |
 | [13] | lv |      | Battery output threshold               |                 |                 |
-| [14] | cj |      | Scene               |                 |                 |
+| [14] | cj |      | Scene               | früh/mittag/nacht , low/mid/high ... weiss gerade nicht mehr die reihenfolge ;)                |                 |
 | [15] | kn |      | Battery capacity               |                 |                 |
 | [16] | g1 |      | Output power 1               |                 |                 |
 | [17] | g2 |      | Output power 2               |                 |                 |
