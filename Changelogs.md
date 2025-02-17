@@ -11,10 +11,16 @@
 | 137 | Switch delay | Release | 23.04.2024 |
 | 138 | Parallel communication ( MQTT ) | Release | 13.05.2024 |
 | 139 | Optimize discharge lithium protection | Beta | 07.06.2024 |
+| | | | |
 | 140² | Push carefully to eliminate the short circuit | Beta | 12.06.2024 |
 | 141.5 | Parallel machine (MQTT) loss optimization, data upload | Beta | 23.08.2024 |
 | 141.7³ | Based on 141.5 with short circuit protection turned off. | Beta | 23.08.2024 |
 | 141.11 | Optimized transparent transmission to discharge for 6 minutes, compatible with Deye relay | Release | 05.09.2024 |
+| | | | |
+| 142.6 | TBD | TBD | 28.11.2024 |
+| 142.11 | TBD | TBD | 06.12.2024 |
+| | | | |
+| 144.1 | TBD | TBD | 13.02.2025 |
 
 ¹ Die 132 gibt es in zwei Ausführungungen. Einmal von der 1.23 und von 124 ( Charge 1 und 2 - Bootloader dependant ? )
 ² Bei der 140 kann es vorkommen, das es zu einem Bootloop kommt. Dieser verschwindet, sobald man wieder Power zuführt.
