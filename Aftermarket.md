@@ -43,7 +43,7 @@
 
 ***Project: Big Boy - BIG DC-Bank w/ ac/solar charging / on/off-grid discharge / dc-devlivery ( basicly all above in on big tOWER )***
 
-- 4 Batteriepacks ( 4 â 2240 ~ 8860 kwh )
+- 4 Batteriepacks ( 4 â 2240 ~ 8960 kwh )
 
 
 | Bauteil  | Beschreibung | Ersatz | Link |
