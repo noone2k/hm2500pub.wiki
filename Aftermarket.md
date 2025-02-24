@@ -40,3 +40,17 @@
 | C14-Plug | Kaltgeräte Buchse                                            |        |      |
 |          |                                                                |        |      |
 
+
+***Project: Big Boy - BIG DC-Bank w/ ac/solar charging / on/off-grid discharge / dc-devlivery ( basicly all above in on big tOWER )***
+
+- 4 Batteriepacks ( 4 â 2240 ~ 8860 kwh )
+
+
+| Bauteil  | Beschreibung | Ersatz | Link |
+|----------|--------------------------------------------------------------|--------|------|
+| Step-Down| Boost und/oder StepDown Converter ( DC-DC ) |        |      |
+| C14-Plug | Kaltgeräte Buchse                                            |        |      |
+| BMS/Balancer | blaue daly                                                |        |      |
+| MPPT-Charger | bei ~40V panel und 50V batterie, muss es ein Boost Converter sein ( habe gerade von powmgr 3-4 hier, lüppt ganz gut )            |        |      |
+
+![Roh-Gerippe - 1](img/20250224_155003.jpg){width=300}
