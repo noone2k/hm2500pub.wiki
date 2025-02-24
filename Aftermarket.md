@@ -49,7 +49,7 @@ abgesehen vom platz, gabs noch andere technische , sagen wir, gegebenheiten ... 
 
 geplante specs ... very fluid ... :grin: 
 
-- 4 Batteriepacks ( 4 â 2240 ~ 8960 kwh )
+- 4 Batteriepacks ( 4 â 2240 ~ 8960 wh )
 - 2000 Watt Grid Tie Inverter ( mom. hängt da nen HM-600, war in griffweite )
 - 2000 Watt Off Grid Inverter ( so pi mal daumen, ne ungefähre ausnummer ... ma gucke .. data bouss und wie se alle heissen ... )
 - 1500 Watt on Grid Loader ( aktuell einfach ein 1500W Schaltnetzteil mit nem RD6024 gekoppelt .. )
