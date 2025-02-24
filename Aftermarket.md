@@ -43,7 +43,16 @@
 
 ***Project: Big Boy - BIG DC-Bank w/ ac/solar charging / on/off-grid discharge / dc-devlivery ( basicly all above in on big tOWER )***
 
+( wollte ich erst m.h. von victron aufbauen ... da passt dann aber nicht alles in das "rack", welches später in ein billy(tm) soll ) ...
+abgesehen vom platz, gabs noch andere technische , sagen wir, gegebenheiten ... die sind, wie se sind ...
+
+
 - 4 Batteriepacks ( 4 â 2240 ~ 8960 kwh )
+- 2000 Watt Grid Tie Inverter ( mom. hängt da nen HM-600, war in griffweite )
+- 2000 Watt Off Grid Inverter ( so pi mal daumen, ne ungefähre ausnummer ... ma gucke .. data bouss und wie se alle heissen ... )
+- 1500 Watt on Grid Loader ( aktuell einfach ein 1500W Schaltnetzteil mit nem RD6024 gekoppelt .. )
+
+- note: look at meanwell bic-2200 ... bi-directional ac-dc ... could possibly replace hoymiles and ac-loader ..
 
 
 | Bauteil  | Beschreibung | Ersatz | Link |
