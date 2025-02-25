@@ -41,7 +41,10 @@
 |          |                                                                |        |      |
 
 
-***Project: Big Boy - BIG DC-Bank w/ ac/solar charging / on/off-grid discharge / dc-devlivery ( basicly all above in on big tOWER )***
+***
+
+
+***Project: Big Boy - BIG DC-Bank w/ ac/solar charging / on/off-grid discharge / dc-delivery ( basicly all above in on big tOWER )***
 
 ( wollte ich erst m.h. von victron aufbauen ... da passt dann aber nicht alles in das "rack", welches später in ein billy(tm) soll ) ...
 abgesehen vom platz, gabs noch andere technische , sagen wir, gegebenheiten ... die sind, wie se sind ...
