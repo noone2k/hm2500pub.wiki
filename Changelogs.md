@@ -55,3 +55,4 @@
 | 218.7  | 1. Change the output backflow judgment voltage from 16V to 30V 2. Increase the time period to 5 segments 3. Support OTA upgrade with power supply package | Release | 11.10.2024 |
 | 221.1  | TBD | Beta | TBD |
 | 224.3  | Add support for more Smart Meters (CT002, CT003, Shelly Pro 3EM, Shelly EM Gen3, Shelly Pro EM50) | Beta | 17.01.2025 |
+| 224.5  | Small fixes for Smartmeter support | Beta | 26.02.2025 |
