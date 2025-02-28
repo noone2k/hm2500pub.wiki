@@ -59,5 +59,3 @@
 | 224.3  | Add support for more Smart Meters (CT002, CT003, Shelly Pro 3EM, Shelly EM Gen3, Shelly Pro EM50) | Beta | 17.01.2025 |
 | 224.5  | Small fixes for Smartmeter support | Beta | 26.02.2025 |
 
-small note: dates arent really fixed ... a "release" can have different dates ( "released" several times under the same # )
-or different binaries under the same # ... ( but this mess is very rare ... and happened maybe 2-3 times - while the transistion happened :grin: )
