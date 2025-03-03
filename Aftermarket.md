@@ -59,7 +59,7 @@ geplante specs ... very fluid ... :grin:
 - 4 MPPT-Boost Converter ( aktuell 2x powmr-boost-10a laufen )
 - 100te USB Buchsen/Carplugs/dc51xx/banane/xt - für jeden erdenklichen Fall :grin: 
 
-- note: look at meanwell bic-2200 ... bi-directional ac-dc ... could possibly replace hoymiles and ac-loader ..
+- note: look at meanwell bic-2200-48CAN ... bi-directional ac-dc ... could possibly replace hoymiles and ac-loader ..
 
 
 | Bauteil  | Beschreibung | Ersatz | Link |
