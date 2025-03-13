@@ -3,7 +3,7 @@
 Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Aufrufe über euren eigenen MQTT-Server auszuführen.
 
 # Einrichtung
-Zur Einrichtung des lokalen internen MQTT gibt es zwei Wege:
+Zur Einrichtung des lokalen internen MQTT gibt es u.a., folgende 2-3 Wege:
 
 1. Per App
 
@@ -26,6 +26,12 @@ Die Optionen zur Einrichtung und Ansehen der Dokumentation in der APP werden dan
     1   = encryption
     note: leaving user/passwd empty works ...
 ```
+
+3. per BLE + Webbrowser ( Chrome / WebBLE )
+
+https://tomquist.github.io/hame-relay/b2500.html
+
+
 
 **Hinweis**: Nach Aktivierung und Einrichtung deines lokalen MQTT hat der Support keine Möglichkeit mehr, dir Unterstützung anzubieten,
 da sie dann nicht mehr auf deine Speicher zugreifen können.
