@@ -295,8 +295,8 @@ notes:
 | o1 |      | Output State 1               | 0 = off / 1 = on          |                 |
 | o2 |      | Output State 2               | ^^                |                 |
 | | | | | |
-| i1 |      | unknown               |  new compared to cd=01 |                 |
-| i2 |      | unknown               |  new compared to cd=01 |                 |
+| i1 |      | Solar output voltage 1               |  new compared to cd=01 |                 |
+| i2 |      | Solar output voltage 2               |  new compared to cd=01 |                 |
 | | | | | |
 | g1 |      | Output power 1               |                 |                 |
 | g2 |      | Output power 2               |                 |                 |
@@ -305,10 +305,10 @@ notes:
 | sp |      | Automatic power size of the monitor |                 |                 |
 | st |      | The power transmitted by the monitor |                 |                 |
 | | | | | |
-| c1 | | unknown | | 218.5 |
-| c2 | | unknown | | 218.5 |
-| c3 | | unknown | | 218.5 |
-| c4 | | unknown | | 218.5 |
+| c1 | | Solar input current 1 | | 218.5 |
+| c2 | | Solar input current 2 | | 218.5 |
+| c3 | | Solar output current 1 | | 218.5 |
+| c4 | | Solar output current 2 | | 218.5 |
 | ps | | unknown | | 218.5 |
 | bb | | Batteriepack intern - Power | | 218.5 |
 | bv | | Batteriepack intern - Voltage | | 218.5 |
