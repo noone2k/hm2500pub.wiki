@@ -262,10 +262,10 @@ notes:
 | r4 |      | SSR2 (44h)            | new compared to cd=01 | 216.17 |
 | r5 |      | SSR3 (45h)            | new compared to cd=01 | 216.17 |
 | | | | | |
-| bc | | unknown | | 218.5 |         
-| bs | | unknown | | 218.5 |         
-| bt | | unknown | | 218.5 |         
-| it | | unknown | | 218.5 | 
+| bc |      | Daily total battery charging power | | 218.5 |
+| bs |      | Daily total battery discharging power | | 218.5 |
+| pt |      | Daily total photovoltaic charging power | | 218.5 |
+| it |      | Daily micro reverse output total power | | 218.5 |
 | d4 |      | Time4 enable status            |                 | 218.5 |
 | e4 |      | Time4 start time               |                 | 218.5 |
 | f4 |      | Time4 end time                 |                 | 218.5 |
