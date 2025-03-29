@@ -91,7 +91,7 @@ $DEV_MAC ist deine BLE-Macadresse (wie in der Powerzero- oder Marstek-App angeze
 | cd=26 |      | Abfrage: ???                  |                 | 224.3           |
 | cd=27 |      | Set Smartmeter                |                 | 224.3           |
 | cd=28 |      | Abfrage: Smartmeter           |                 | 224.3           |
-|       |      |                               |                 |                 |
+| cd=29 |      | Befehl: ???                   |                 | 224.14          |
 | cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
 
 
@@ -364,3 +364,8 @@ Eine Beispielimplementierung ist u.a. in der Datei  "[b2500-ble-diag.yaml](https
 - `meter=6`: Shelly Pro EM50
 
 `mac` muss scheinbar immer `000000000000` sein.
+
+**Befehl cd=29** ???
+> cd=29,single_mode=X,b2500_num=Y
+- X is either 0 or 1 (defaults to 0 if invalid)
+- Y is some numeric value that gets checked against the range 5000 - 5499 at some point
