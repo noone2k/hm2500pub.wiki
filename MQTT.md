@@ -102,7 +102,8 @@ notes:
 # Antworten
 
 **Befehl cd=01** Status
-> p1=1,p2=0,w1=89,w2=0,pe=38,vv=224,sv=3,cs=1,cd=0,am=0,o1=0,o2=0,do=100,lv=0,cj=2,kn=851,g1=0,g2=0,b1=0,b2=0,md=0,d1=0,e1=5:50,f1=23:40,h1=100,d2=0,e2=0:0,f2=18:40,h2=600,d3=0,e3=0:0,f3=24:0,h3=110,sg=0,sp=80,st=0,tl=21,th=22,tc=0,tf=0,fc=202310231502,id=5,a0=38,a1=0,a2=0,l0=2,l1=0,c0=0,c1=4,bc=323,bs=55,pt=361,it=50,m0=0,m1=0,m2=0,m3=0,d4=0,e4=8:0,f4=15:40,h4=500,d5=0,e5=4:0,f5=15:40,h5=700,lmo=1863,lmi=1346,lmf=0,uv=107
+> p1=0,p2=1,w1=0,w2=77,pe=12,vv=108,sv=2,cs=0,cd=0,am=0,o1=0,o2=0,do=90,lv=0,cj=2,kn=268,g1=0,g2=0,b1=0,b2=0,md=0,d1=1,e1=0:0,f1=8:40,h1=0,d2=1,e2=9:0,f2=12:40,h2=0,d3=1,e3=13:0,f3=15:40,h3=0,sg=0,sp=80,st=0,tl=22,th=22,tc=0,tf=0,fc=202310231502,id=5,a0=12,a1=0,a2=0,l0=0,l1=0,c0=0,c1=4,bc=0,bs=0,pt=1643,it=0,m0=0,m1=0,m2=0,m3=0,d4=1,e4=20:39,f4=21:19,h4=0,d5=0,e5=4:0,f5=15:40,h5=700,lmo=800,lmi=1155,lmf=0,uv=107,sm=0,bn=0,ct_t=8,tc_dis=0
+
 
 `Bodo: "Die Antworten kamen bei mir in FW 220.12 in dieser Reihenfolge an (index), falls jemand die Daten per Array auslesen möchte."`
 
@@ -186,6 +187,11 @@ notes:
 | [67] | lmf |	    | Limiting (including input and output restrictions) | z.B.: 0 | 220.12? |
 | | | | | | |
 | [68] | uv |	    | Bootloader Version             | 107 | 224.3 |
+| | | | | | |
+| [69] | sm |	    | unknown | z.B.: 0 | V4/226.1 |
+| [70] | bn |	    | unknown | z.B.: 0 | V4/226.1 |
+| [71] | ct_t |	    | unknown | z.B.: 8 | V4/226.1 |
+| [72] | tc_dis |	    | unknown | z.B.: 0 | V4/226.1 |
 
 **Befehl cd=13** Zellinfos
 > a0=3366,a1=3366,a2=3366,a3=3367,a4=3367,a5=3366,a6=3367,a7=3366,a8=3367,a9=3367,aa=3367,ab=3367,ac=3367,ad=3367,ae=0,af=0,b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0,b7=0,b8=0,b9=0,ba=0,bb=0,bc=0,bd=0,be=0,bf=0,c0=0,c1=0,c2=0,c3=0,c4=0,c5=0,c6=0,c7=0,c8=0,c9=0,ca=0,cb=0,cc=0,cd=0,ce=0,cf=0
