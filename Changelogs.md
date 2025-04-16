@@ -1,4 +1,4 @@
-# V1
+# V1 ( HMB )
 
 | FW  | Notes                | Type    | Released |
 |-----|----------------------|---------|----------|
@@ -26,7 +26,7 @@
 ² Bei der 140 kann es vorkommen, das es zu einem Bootloop kommt. Dieser verschwindet, sobald man wieder Power zuführt.
 ³ Fehler im "Verteilersystem" von Hametech ... aktuell kann diese nicht eingespielt werden. ( Space in Filename )
 
-# V1.2/V2
+# V1.2/V2/V3 ( HMA/HMK )
 
 | FW  | Notes                | Type    | Released |
 |-----|----------------------|---------|----------|
@@ -61,3 +61,14 @@
 | 224.8  | TBD | TBD | 11.03.2025 |
 | 224.14  | TBD | TBD | 24.03.2025 |
 
+
+# V4 ( HMJ )
+
+| FW  | Notes                | Type    | Released |
+|-----|----------------------|---------|----------|
+| 100 | Auslieferungsversion | Release | 23.12.2024 |
+| 101 | TBD | TBD | 18.02.2025 |
+| 104 | TBD | TBD | 20.02.2025 |
+| 106 | TBD | TBD | 24.03.2025 |
+| 108 | TBD | TBD | 09.04.2025 |
+| 226 | TBD | TBD | 15.04.2025 |
