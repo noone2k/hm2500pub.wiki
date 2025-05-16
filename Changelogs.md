@@ -61,6 +61,7 @@
 | 224.8  | TBD | TBD | 11.03.2025 |
 | 224.14  | TBD | TBD | 24.03.2025 |
 | 226.5  | new crypto layer, like hmj-108+  | TBD | 18.04.2025 |
+| 228.x  | TBD  | TBD | 15.05.2025 |
 
 
 # V4 ( HMJ )
@@ -72,4 +73,5 @@
 | 104.6 | TBD | TBD | 20.02.2025 |
 | 106.20 | TBD | TBD | 24.03.2025 |
 | 108.2 | AES-crypto layer ?!? | TBD | 09.04.2025 |
-| 226.1 | TBD | TBD | 15.04.2025 |
+| 226.1 | maybe an accidental fw ??? - removed | TBD | 15.04.2025 |
+| 110.x | TBD | TBD | 15.05.2025 |
