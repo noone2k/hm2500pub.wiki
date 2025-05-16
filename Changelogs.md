@@ -1,3 +1,6 @@
+**important note**: if no newer fw is needed ( functionality/whatever ) stick with 144.x ( v1 ) / 224.x ( v2 and up ) / 106.x ( v4 ). - any fw without crypto layer - ble should still be working / mqtt could be make problems ...
+
+
 # V1 ( HMB )
 
 | FW  | Notes                | Type    | Released |
