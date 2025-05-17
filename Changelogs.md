@@ -60,7 +60,7 @@
 | 224.5  | Small fixes for Smartmeter support | Beta | 26.02.2025 |
 | 224.8  | TBD | TBD | 11.03.2025 |
 | 224.14  | TBD | TBD | 24.03.2025 |
-| 226.5  | new crypto layer, like hmj-108+  | TBD | 18.04.2025 |
+| 226.5  | new crypto layer, like hmj-108+ / auto-passthrough | TBD | 18.04.2025 |
 | 228.1  | TBD  | TBD | 15.05.2025 |
 
 
