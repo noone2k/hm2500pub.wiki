@@ -93,6 +93,7 @@ $DEV_MAC ist deine BLE-Macadresse (wie in der Powerzero- oder Marstek-App angeze
 | cd=28 |      | Abfrage: Smartmeter           |                 | 224.3           |
 | cd=29 |      | Befehl: ???                   |                 | 224.14          |
 | cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
+| cd=31 |      | Befehl: Überschusseinspeisung |                 | 226.5           |
 
 
 notes:
@@ -375,3 +376,8 @@ Eine Beispielimplementierung ist u.a. in der Datei  "[b2500-ble-diag.yaml](https
 > cd=29,single_mode=X,b2500_num=Y
 - X is either 0 or 1 (defaults to 0 if invalid)
 - Y is some numeric value that gets checked against the range 5000 - 5499 at some point
+
+**Befehl cd=31** Überschusseinspeisung (Surplus Feed-in)
+> cd=31,touchuan_disa=X
+- X=0 -> Enable
+- x=1 -> Disable
