@@ -25,7 +25,7 @@
 |           |0x34   | 0\|1      | ??? |
 |           |||
 | **226.5**    |       |         | **Beta** |
-|           |0x35   | 0\|1     | auto passthrough |
+|           |0x35   | 0\|1     | Überschusseinspeisung |
 |           |0x36   | <.,.>     | ??? |
 
 
