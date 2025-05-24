@@ -62,6 +62,7 @@
 | 224.14  | TBD | TBD | 24.03.2025 |
 | 226.5  | new crypto layer, like hmj-108+ / Überschusseinspeisung | Release | 18.04.2025 |
 | 228.1  | TBD  | TBD | 15.05.2025 |
+| 228.2  | add ecotracker support  | Beta | 23.05.2025 |
 
 
 # V4 ( HMJ )
