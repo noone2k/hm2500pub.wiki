@@ -77,3 +77,4 @@
 | 226.1 | wrong labeled fw ??? - removed | TBD | 15.04.2025 |
 | 110.6 | TBD | TBD | 15.05.2025 |
 | 110.9 | add ecotracker support | beta | 23.05.2025 |
+| 112.2 | TBD | TBD | 06.06.2025 |
