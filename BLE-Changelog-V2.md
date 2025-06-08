@@ -2,7 +2,7 @@
 | FW    |   cmd     |   param   | diz   |
 |-------|-----------|-----------|-------|
 | **1.60**| | | **RELEASE** | 
-|         |0x11     | 0x00 | enable adaptiv |
+|         |0x11     | 0x01 | enable adaptiv |
 |         |0x12     | 0x00 | set timers |
 |         |0x13     | 0x00 | get timers |
 | **212.18**| | | **RELEASE** | 
