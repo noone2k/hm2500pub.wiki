@@ -19,7 +19,7 @@
 |           |0x2e   |       | ??? |
 |           |0x31   | ???     | Set Smartmeter ??? |
 |           |0x32   | 0\|1      | Get Smartmeter ??? |
-|           |0x33   |      | ??? |
+|           |0x33   | 0x01     | Get CT PowerInfo |
 |           |||
 | **224.8**    |       |         | **Beta** |
 |           |0x34   | 0\|1      | ??? |
