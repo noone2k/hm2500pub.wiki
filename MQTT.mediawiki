@@ -1,15 +1,15 @@
 # interne MQTT Schnitstelle
 
-Ab der FW 138 (V1) bzw. FW 210 (V2) gibt es die Möglichkeit direkt die MQTT Aufrufe über euren eigenen MQTT-Server auszuführen.
+Ab der FW 138 (V1) bzw. FW 210 (V2) or FW 10x (V4) gibt es die Möglichkeit direkt die MQTT Aufrufe über euren eigenen MQTT-Server auszuführen.
 
 # Einrichtung
 Zur Einrichtung des lokalen internen MQTT gibt es u.a., folgende 2-3 Wege:
 
 1. Per App
 
-Um die Einrichtung per App zu aktivieren: 
-- gehe auf [Energy Management System](https://eu.hamedata.com/app/AfterSales/login.html) und logge dich mit deinen Daten deiner App ein.
-- Aktiviere dort MQTT.
+Um die Einrichtung per App zu aktivieren:
+
+- In deiner App ( PowerZero / Marstek ) direkt beim Support um MQTT-Freischaltung bitten.
 - Anschließend kannst du in deiner APP ( PowerZero / Marstek ) deinen MQTT Broker eingeben.
 - Zusätzlich wird dir die offizielle Dokumentation in der APP angeboten.
 
