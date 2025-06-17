@@ -63,7 +63,7 @@
 | 226.5  | new crypto layer, like hmj-108+ / Überschusseinspeisung | Release | 18.04.2025 |
 | 228.1  | TBD  | TBD | 15.05.2025 |
 | 228.2  | add ecotracker support / ( btw. previous mac-scheme-mqtt-queries working again - client_id still a mess ) | Beta | 23.05.2025 |
-
+| 229.2  | TBD  | TBD | 17.06.2025 |
 
 # V4 ( HMJ )
 
