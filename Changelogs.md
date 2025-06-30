@@ -78,3 +78,4 @@
 | 110.6 | TBD | TBD | 15.05.2025 |
 | 110.9 | add ecotracker support | beta | 23.05.2025 |
 | 112.2 | TBD | TBD | 06.06.2025 |
+| 113.1 | TBD | TBD | 30.06.2025 |
