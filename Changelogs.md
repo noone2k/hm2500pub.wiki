@@ -64,6 +64,7 @@
 | 228.1  | TBD  | TBD | 15.05.2025 |
 | 228.2  | add ecotracker support / ( btw. previous mac-scheme-mqtt-queries working again - client_id still a mess ) | Beta | 23.05.2025 |
 | 229.2  | TBD  | TBD | 17.06.2025 |
+| 230.5  | TBD  | TBD | 02.08.2025 |
 
 # V4 ( HMJ )
 
@@ -81,3 +82,4 @@
 | 113.1 | TBD | TBD | 30.06.2025 |
 | 114.19 | TBD | TBD | 11.07.2025 |
 | 115.1 | TBD | TBD | 16.07.2025 |
+| 116.5 | TBD | TBD | 02.08.2025 |
