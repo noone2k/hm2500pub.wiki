@@ -64,7 +64,7 @@
 | 228.1  | TBD  | TBD | 15.05.2025 |
 | 228.2  | add ecotracker support / ( btw. previous mac-scheme-mqtt-queries working again - client_id still a mess ) | Beta | 23.05.2025 |
 | 229.2  | TBD  | TBD | 17.06.2025 |
-| 230.5  | detects my hma as hmf ... data-partition incompatible again ? return to 229.2 ... for now ... | TBD | 02.08.2025 |
+| 230.5  | detects my hma as hmf ... data-partition incompatible again ? - maybe played to much again :) | TBD | 02.08.2025 |
 
 # V4 ( HMJ )
 
