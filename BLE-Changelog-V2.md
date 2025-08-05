@@ -29,7 +29,14 @@
 |           |0x36   | <.,.>     | ??? |
 | **228.2**    |       |         | **Beta** |
 |           |0x37   | ???     | ??? |
+| **230.5**    |       |         | **Beta** |
+|           |0x38   | ???     | network info ( ip/net/sub/gw etc. ) |
+|           |0x39   | ???     | ??? |
+|           |0x3a   | ???     | ??? |
+
+
 
 **_notes_**
 
 * habe erst ab version 1.60 bei der v2 angefangen, die befehle könnten also schon vorher da gewesen sein ;)
+* **aus aktuellem Anlass ( getestet mit FW 230.5 ) : der befehl 0xff mit parm 0x01, versemmelt die Datenpartition .. konnte nur mit einem backup die kiste von nem HMF auf ein HMA "zurück verwandeln" ... have a deeper look ... maybe ...**
