@@ -1,15 +1,16 @@
 # interne BLE Schnitstelle
 
 Zur Basis Steuerung ber BLE.
-( WIP ... BIG WIP ... VERY BIG WIP ... )
+( WIP ... BIG WIP ... VERY BIG WIP ... VERY VERY BIG ... :grin: )
 
+auch erstmal ein passendes format/layout finden ..
 
 # Befehle
 
 | cmd  | param | diz | FW/HW |
 |------|-------|-----|-------|
 | 0x02 | | set Region ||
-|      |1Byte   (0x00 = EU / 0x01 = China / 0x02 = Non-EU) |||
+|      |1Byte | 0x00 = EU <br> 0x01 = China <br> 0x02 = Non-EU <br> ||
 | 0x03 | | runtimeInfo     1Byte   (0x01) ||
 | 0x04 | | DeviceInfo      1Byte   (0x01) ||
 | 0x05 | | Wifi-Config     xByte   ( ssid<.,.>pwd ) ||
