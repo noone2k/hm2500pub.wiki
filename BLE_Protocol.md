@@ -9,16 +9,18 @@ auch erstmal ein passendes format/layout finden ..
 
 | cmd  | param | diz | FW/HW |
 |------|-------|-----|-------|
-| 0x02 | | set Region ||
-|      | 1 Byte | 0x00 = EU <br> 0x01 = China <br> 0x02 = Non-EU <br> ||
-| 0x03 | | get runtimeInfo ||
-|      | 1 Byte | ||
-| 0x04 | | get DeviceInfo||
-|      | 1 Byte | ||
-| 0x05 | String| Wifi-Config ||
-|      | String | ssid<.,.>pwd ||
-| 0x08 | | Wifi-State      1Byte   (0x01)  ????  ||
-| 0x0B | | DOD             1Byte   (0-100) ||
+| 0x02 | 1 Byte | set Region ||
+|      | | 0x00 = EU <br> 0x01 = China <br> 0x02 = Non-EU <br> ||
+| 0x03 | 1 Byte | get runtimeInfo ||
+|      | | 0x01 ||
+| 0x04 | 1 Byte | get DeviceInfo||
+|      | | 0x01 ||
+| 0x05 | String | set Wifi-Config ||
+|      | | ssid<.,.>pwd ||
+| 0x08 | 1 Byte | get Wifi-State ||
+|      | | 0x01 ||
+| 0x0B | 1 Byte| DOD ||
+|      | | 0x01-0x64 ( 1-100 ) ||
 | 0x0C | | Entladeschwelle 2Byte   (0-500) ||
 | 0x0D | | PV2-Passtrough  1Byte   (0x00 on / 0x01 off) ||
 | 0x0E | | PowerOut        1Byte   (0x00 1-2 off / 0x01 1 on / 0x02 2 on / 0x03 1-2 on) ||
