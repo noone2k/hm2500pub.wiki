@@ -1,5 +1,10 @@
 # interne BLE Schnitstelle
 
+# NOCH IN BEARBEITUNG ... nicht herauf verweisen ...
+
+# V0.0a
+
+
 Zur Basis Steuerung ber BLE.
 ( WIP ... BIG WIP ... VERY BIG WIP ... VERY VERY BIG ... :grin: )
 
