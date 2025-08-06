@@ -10,10 +10,13 @@ auch erstmal ein passendes format/layout finden ..
 | cmd  | param | diz | FW/HW |
 |------|-------|-----|-------|
 | 0x02 | | set Region ||
-|      |1Byte | 0x00 = EU <br> 0x01 = China <br> 0x02 = Non-EU <br> ||
-| 0x03 | | runtimeInfo     1Byte   (0x01) ||
-| 0x04 | | DeviceInfo      1Byte   (0x01) ||
-| 0x05 | | Wifi-Config     xByte   ( ssid<.,.>pwd ) ||
+|      | 1 Byte | 0x00 = EU <br> 0x01 = China <br> 0x02 = Non-EU <br> ||
+| 0x03 | | get runtimeInfo ||
+|      | 1 Byte | ||
+| 0x04 | | get DeviceInfo||
+|      | 1 Byte | ||
+| 0x05 | String| Wifi-Config ||
+|      | String | ssid<.,.>pwd ||
 | 0x08 | | Wifi-State      1Byte   (0x01)  ????  ||
 | 0x0B | | DOD             1Byte   (0-100) ||
 | 0x0C | | Entladeschwelle 2Byte   (0-500) ||
