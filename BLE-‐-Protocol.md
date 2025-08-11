@@ -26,11 +26,11 @@ auch erstmal ein passendes format/layout finden ..
 |      | | 0x01 ||
 | 0x0B | 1 Byte | set DOD ||
 |      | | 0x01-0x64 ( 1-100 ) ||
-| 0x0C | 2Byte | set Entladeschwelle ||
+| 0x0C | 2Byte | set Entladeschwelle | V1 |
 |      | | (0-500)  ||
-| 0x0D | 1 Byte  | set PV2-Passtrough ||
+| 0x0D | 1 Byte  | set PV2-Passtrough | V1 |
 |      | | 0x00 = on <br> 0x01 = off ||
-| 0x0E | 1 Byte  | set PowerOut ||
+| 0x0E | 1 Byte  | set PowerOut | V1 |
 |      | | 0x00 = 1-2 off <br> 0x01 = 1 on <br> 0x02 = 2 on <br> 0x03 = 1-2 on ||
 | | | | |
 | 0x09 | | ssid/strength | 134 |
