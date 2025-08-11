@@ -24,11 +24,14 @@ auch erstmal ein passendes format/layout finden ..
 |      | | ssid<.,.>pwd ||
 | 0x08 | 1 Byte | get Wifi-State ||
 |      | | 0x01 ||
-| 0x0B | 1 Byte| DOD ||
+| 0x0B | 1 Byte | set DOD ||
 |      | | 0x01-0x64 ( 1-100 ) ||
-| 0x0C | | Entladeschwelle 2Byte   (0-500) ||
-| 0x0D | | PV2-Passtrough  1Byte   (0x00 on / 0x01 off) ||
-| 0x0E | | PowerOut        1Byte   (0x00 1-2 off / 0x01 1 on / 0x02 2 on / 0x03 1-2 on) ||
+| 0x0C | 2Byte | set Entladeschwelle ||
+|      | | (0-500)  ||
+| 0x0D | 1 Byte  | set PV2-Passtrough ||
+|      | | 0x00 = on <br> 0x01 = off ||
+| 0x0E | 1 Byte  | set PowerOut ||
+|      | | 0x00 = 1-2 off <br> 0x01 = 1 on <br> 0x02 = 2 on <br> 0x03 = 1-2 on ||
 | | | | |
 | 0x09 | | ssid/strength | 134 |
 | | | | |
