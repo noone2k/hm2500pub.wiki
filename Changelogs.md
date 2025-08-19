@@ -66,7 +66,7 @@
 | 229.2  | TBD  | TBD | 17.06.2025 |
 | 230.5  | TBD ( 2nd try ... from 229 to 230 went well ... on the first sight ... ) | TBD | 02.08.2025 |
 | 230.7  | TBD | TBD | 05.08.2025 |
-| 232.2  | TBD | TBD | 11.08.2025 |
+| 232.2  | TBD ( possible new/advanced mqtt engine )| TBD | 11.08.2025 |
 
 # V4 ( HMJ )
 
