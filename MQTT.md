@@ -61,7 +61,7 @@ $DEV_MAC ist deine BLE-Macadresse (wie in der Powerzero- oder Marstek-App angeze
 |-------|------|-------------------------------|-----------------|-----------------|
 | cd=01 |      | Abfrage: Status               |                 |                 |
 | cd=03 |      | Ladeeinstellungen             |                 |                 |
-| cd=04 |      | Entladeeinstellungen          |                 |                 |
+| cd=04 |      | Entladeeinstellungen          |cd04,md=[0-100]  |                 |
 | cd=05 |      | DOD                           |                 |                 |
 | cd=06 |      | Discharge Threshold           |                 | V1              |
 | cd=07 |      | Timer/Adaptive Mode           |                 | V2              |
