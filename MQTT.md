@@ -94,6 +94,7 @@ $DEV_MAC ist deine BLE-Macadresse (wie in der Powerzero- oder Marstek-App angeze
 | cd=29 |      | Befehl: ???                   |                 | 224.14          |
 | cd=30 |      | Abfrage: Fehlercodes          |                 |                 |
 | cd=31 |      | Befehl: Überschusseinspeisung |                 | 226.5           |
+| cd=34 |      | Abfrage: Netzwerk             |                 | ?????           |
 
 
 notes:
