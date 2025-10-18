@@ -194,9 +194,9 @@ notes:
 | | | | | | |
 | [69] | sm |	    | unknown | z.B.: 0 | 226.5 |
 | [70] | bn |	    | unknown | z.B.: 0 | 226.5 |
-| [71] | ct_t |	    | unknown | z.B.: 8 | 226.5 |
+| [71] | ct_t |	    | unknown ( possible ct type - look @ cd=27 ) | z.B.: 8 | 226.5 |
 | [72] | tc_dis |	    | unknown | z.B.: 0 | 226.5 |
-| [73] | ws |	    | unknown | z.B.: 0 | v4 - 114.x |
+| [73] | ws |	    | unknown ( possible wifi signal ) | z.B.: 0 | v4 - 114.x |
 | [74] | fktc |	    | unknown | z.B.: 0 | v4 - 114.x |
 
 
