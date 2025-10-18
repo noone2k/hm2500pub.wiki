@@ -225,7 +225,7 @@ notes:
 
 
 **Befehl cd=15** Status 1 ( similar cd=01 - split into 15/16 )
-> pe=67,vv=216,sv=17,cs=0,cd=0,am=0,do=100,lv=0,cj=2,kn=1500,b1=0,b2=0,d1=0,e1=0:30,f1=6:30,h1=260,d2=0,e2=12:30,f2=20:30,h2=123,d3=0,e3=0:0,f3=24:0,h3=80,tl=27,th=27,tc=0,tf=0,fc=202310231502,id=5,a0=67,a1=0,a2=0,l0=2,l1=0,ws=-71,r3=0,r4=0,r5=131,bc=985,bs=0,pt=1251,it=0,d4=0,e4=2:1,f4=15:12,h4=80,d5=0,e5=11:0,f5=11:28,h5=80
+> pe=38,vv=118,sv=3,cs=0,cd=0,am=0,do=100,lv=800,cj=1,kn=851,b1=0,b2=0,d1=1,e1=0:0,f1=23:59,h1=800,d2=0,e2=0:0,f2=23:59,h2=80,d3=0,e3=0:0,f3=23:59,h3=80,tl=21,th=21,tc=0,tf=0,fc=202409090159,id=5,a0=38,a1=0,a2=0,l0=0,l1=0,ws=-39,r3=0,r4=0,r5=3,bc=0,bs=0,pt=0,it=0,d4=0,e4=0:0,f4=23:59,h4=80,d5=0,e5=0:0,f5=23:59,h5=80,lmo=1867,lmi=1348,lmf=0,sm=0,bn=0,tc_dis=1
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
@@ -286,10 +286,19 @@ notes:
 | d5 |      | Time5 enable status            |                 | 218.5 | 
 | e5 |      | Time5 start time               |                 | 218.5 |
 | f5 |      | Time5 end time                 |                 | 218.5 |
-| h5 |      | Time5 output value             |                 | 218.5 |              
+| h5 |      | Time5 output value             |                 | 218.5 |
+| lmo |	    | Rated output power of device output | z.B.: 1476 | 220.12? |
+| lmi |	    | Rated input power of device input | z.B.: 666 | 220.12? |
+| lmf |	    | Limiting (including input and output restrictions) | z.B.: 0 | 220.12? |
+| sm |	    | unknown | z.B.: 0 | 226.5 |
+| bn |	    | unknown | z.B.: 0 | 226.5 |
+| ct_t |	    | unknown ( possible ct type - look @ cd=27 ) | z.B.: 8 | 226.5 |              
 
 **Befehl cd=16** Status 2 ( similar cd=01 - split into 15/16 )
 > p1=1,p2=1,m1=31257,m2=31257,w1=41,w2=43,e1=0,e2=0,o1=0,o2=0,i1=182,i2=182,g1=0,g2=0,sg=0,sp=80,st=0
+
+> p1=0,p2=0,m1=32,m2=32,c1=0,c2=0,w1=0,w2=0,e1=1,e2=1,o1=2,o2=2,i1=6982,i2=5657,c3=10,c4=0,g1=0,g2=0,sg=0,sp=80,st=0,
+> ps=4,bb=0,bv=46688,bc=201,sb=0,sv=0,sc=0,lb=0,lv=0,lc=0,ct_t=7
 
 | cmd   | parm | diz                           | notes           | HW/FW ¹         |
 |-------|------|-------------------------------|-----------------|-----------------|
