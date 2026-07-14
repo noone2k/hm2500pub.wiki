@@ -106,7 +106,7 @@ notes:
 **Befehl cd=01** Status
 > p1=0,p2=1,w1=0,w2=77,pe=12,vv=108,sv=2,cs=0,cd=0,am=0,o1=0,o2=0,do=90,lv=0,cj=2,kn=268,g1=0,g2=0,b1=0,b2=0,md=0,d1=1,e1=0:0,f1=8:40,h1=0,d2=1,e2=9:0,f2=12:40,h2=0,d3=1,e3=13:0,f3=15:40,h3=0,sg=0,sp=80,st=0,tl=22,th=22,tc=0,tf=0,fc=202310231502,id=5,a0=12,a1=0,a2=0,l0=0,l1=0,c0=0,c1=4,bc=0,bs=0,pt=1643,it=0,m0=0,m1=0,m2=0,m3=0,d4=1,e4=20:39,f4=21:19,h4=0,d5=0,e5=4:0,f5=15:40,h5=700,lmo=800,lmi=1155,lmf=0,uv=107,sm=0,bn=0,ct_t=8,tc_dis=0
 
->p1=%d,p2=%d,w1=%d,w2=%d,pe=%d,vv=%d,sv=%d,cs=%d,cd=%d,am=%d,o1=%d,o2=%d,do=%d,lv=%d,cj=%d,kn=%d,g1=%d,g2=%d,b1=%d,b2=%d,md=%d,d1=%d,e1=%d:%d,f1=%d:%d,h1=%d,d2=%d,e2=%d:%d,f2=%d:%d,h2=%d,d3=%d,e3=%d:%d,f3=%d:%d,h3=%d,sg=%d,sp=%d,st=%d,tl=%d,th=%d,tc=%d,tf=%d,fc=%s,id=%d,a0=%d,a1=%d,a2=%d,l0=%d,l1=%d,c0=%d,c1=%d,bc=%d,bs=%d,pt=%d,it=%d,m0=%d,m1=%d,m2=%d,m3=%d,d4=%d,e4=%d:%d,f4=%d:%d,h4=%d,d5=%d,e5=%d:%d,f5=%d:%d,h5=%d,lmo=%d,lmi=%d,lmf=%d,uv=%d,sm=%d,bn=%d,ct_t=%d,tc_dis=%d,ws=%d,fktc=%d
+>p1=%d,p2=%d,w1=%d,w2=%d,pe=%d,vv=%d,sv=%d,cs=%d,cd=%d,am=%d,o1=%d,o2=%d,do=%d,lv=%d,cj=%d,kn=%d,g1=%d,g2=%d,b1=%d,b2=%d,md=%d,d1=%d,e1=%d:%d,f1=%d:%d,h1=%d,d2=%d,e2=%d:%d,f2=%d:%d,h2=%d,d3=%d,e3=%d:%d,f3=%d:%d,h3=%d,sg=%d,sp=%d,st=%d,tl=%d,th=%d,tc=%d,tf=%d,fc=%s,id=%d,a0=%d,a1=%d,a2=%d,l0=%d,l1=%d,c0=%d,c1=%d,bc=%d,bs=%d,pt=%d,it=%d,m0=%d,m1=%d,m2=%d,m3=%d,d4=%d,e4=%d:%d,f4=%d:%d,h4=%d,d5=%d,e5=%d:%d,f5=%d:%d,h5=%d,lmo=%d,lmi=%d,lmf=%d,uv=%d,sm=%d,bn=%d,ct_t=%d,tc_dis=%d,ws=%d,fktc=%d,ct_dev=%s
 
 
 
@@ -199,6 +199,7 @@ notes:
 | [72] | tc_dis |	    | Überschusseinspeisung | z.B.: 0 | 226.5 |
 | [73] | ws |	    | unknown ( possible wifi signal ) | z.B.: 0 | v4 - 114.x |
 | [74] | fktc |	    | unknown | z.B.: 0 | v4 - 114.x |
+| [75] | ct_dev |	    | unknown | | 117.x/231.x |
 
 
 **Befehl cd=13** Zellinfos
