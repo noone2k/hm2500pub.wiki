@@ -98,5 +98,5 @@
 
 
 
-TBD = to be determined ~ muss noch "festgelegt"/"bestimmt" werden ;)
+TBD = to be determined
 
