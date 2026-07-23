@@ -34,7 +34,7 @@ Falls ausverkauft: Mal bei RC-Coptern und anderen ähnliche Spielereien gucken. 
 ### Verkabelung
 Mit Schere, Abisolierzange und Wago-Klemmen verbindest du die Kabel des Daly Balancers mit den JST-PH-Stecker-Verlängerungen. Die Kabel sind für 1A ausgelegt. Die Pin-Belegung erfolgt im Kreuzschema:
 
-*   **1. PH9** (Schwarz) ➡️ **1. Balancer** (Schwarz / B-)
+*   **1. PH9** (Schwarz) ➡️ **1. Balancer** (Schwarz / B0)
 *   **1. PH8** (Schwarz) ➡️ **2. Balancer** (Blau / B1)
 *   **2. PH9** (Rot) ➡️ **3. Balancer** (Blau / B2)
 *   **2. PH8** (Rot) ➡️ **4. Balancer** (Blau / B3)
