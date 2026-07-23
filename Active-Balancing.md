@@ -65,7 +65,6 @@ oder wenn man auf die Buchse auf dem Board anschaut, wo die Aussparung für die 
 Nutze die Daly App (die Version mit dem grünen Symbol, gelabelt als **SMART BMS**). Die Verbindung läuft via Bluetooth, UART oder RS485.
 
 *   **Daly BMS via ESP32:** Das BMS lässt sich per BLE auslesen und schalten. Das passende ESPHome-Projekt dafür stammt von GitHub-User **[syssi/esphome-daly-bms](https://github.com/syssi/esphome-daly-bms)**. Damit wird das BMS direkt über Bluetooth in Home Assistant eingebunden.
-    *   **YAML-Generator:** Das Projekt **[tomquist/esphome-b2500](https://github.com/tomquist/esphome-b2500)** baut auf diesen Daten auf und bietet einen Generator zur einfacheren Erstellung der ESPHome-Konfiguration.Erleichtert die Controlling der Zellen IM B2500 ...
 *   **Zellenzahl:** Die AutoConfig sollte automatisch **14 Zellen** erkennen.
 
 #### Richtwerte für das 14S 50Ah Setup des B2500:
@@ -83,3 +82,9 @@ Ober- und Unterspannung-schutz, kann man ausreizen bis 3,65V und 2.8V. Habe mich
 
 *Da es hier primär um die Hardware geht: Detaillierte Hinweise, Diagramme und Parameter-Tabellen folgen oder können von der Community ergänzt werden.*
 
+
+
+Nochmal kurz ein Verweise auf 3rd Party Tools, die helfen, ggf., Probleme zu identifizieren:
+
+* **YAML-Generator:** Das Projekt **[tomquist/esphome-b2500](https://github.com/tomquist/esphome-b2500)** bietet einen Generator zur einfacheren Erstellung der ESPHome-Konfiguration für den BC2500. Erleichtert das Kontrolling der Zellen.
+* Für nen schnellen Check per Chrome ( tablet/handy/Laptop/PC ):  [WEB](https://tomquist.github.io/hmjs/)
