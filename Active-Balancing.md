@@ -76,11 +76,12 @@ Nutze die Daly App (die Version mit dem grünen Symbol, gelabelt als **SMART BMS
 | :--- | :--- | :--- |
 | **Zellenzahl (Cell Count)** | – | 14 |
 | **Nennkapazität (Capacity)** | – | 50 Ah |
-| **Oberspannungsschutz (Overvoltage Protection)** | 3,65 V | 51,1 V |
-| **Unterspannungsschutz (Undervoltage Protection)** | 2,50 V | 35,0 V |
-| **Unterspannung Warnung (Low Voltage Alarm)** | 2,80 V | 39,2 V |
-| **Balancing Startspannung (Start Voltage)** | 3,20 V | – |
-| **Max. Zelldifferenz (Trigger Delta)** | 0,02 V bis 0,05 V | – |
+| **Oberspannungsschutz (Overvoltage Protection)** | 3,60 V | 50,4 V |
+| **Unterspannungsschutz (Undervoltage Protection)** | 3,00 V | 42 V |
+| **Balancing Startspannung (Start Voltage)** | 3,40 V | – |
+| **Max. Zelldifferenz (Trigger Delta)** | 0,01 V | – |
+
+Ober- und Unterspannung-schutz, kann man ausreizen bis 3,65V und 2.8V. Habe mich aber für ne etwas moderatere Einstellung entschieden.
 
 *Da es hier primär um die Hardware geht: Detaillierte Hinweise, Diagramme und Parameter-Tabellen folgen oder können von der Community ergänzt werden.*
 
