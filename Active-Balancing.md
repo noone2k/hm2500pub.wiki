@@ -8,7 +8,7 @@
 *   **Tipp:** Defekte Zellen aussortieren. Entweder als Ersatzteil aufheben oder für kleine DIY-Projekte nutzen (z. B. 2-3 Zellen mit Mini-BMS + DC-Step-Down für 5 V USB / 3,3 V ESP32-Projekte oder Powerbanks).
 
 ### ⚠️ Muy Importante
-Beschaltung vor dem Einschalten unbedingt doppelt prüfen! Dieser Draft entsteht aus der Retrospektive und mit Blick in den **[BigBoy]()**. Beachte immer die aktuellen Anleitungen deiner Geräte (Erweiterungen folgen).
+Beschaltung vor dem Einschalten unbedingt doppelt prüfen! Dieser Draft entsteht aus der Retrospektive und mit Blick in den **[[BigBoy](https://github.com/noone2k/hm2500pub/wiki/Aftermarket)]**. Beachte immer die aktuellen Anleitungen deiner Geräte (Erweiterungen folgen).
 
 ---
 
@@ -17,7 +17,7 @@ Hier wird der Vorgang beispielhaft mit einem **100A Daly BMS (inkl. 1A Active Ba
 
 Beim **B2500** reicht es, das Gehäuse so weit zu öffnen, bis der Deckel und das Zwischenstück abgenommen werden können. Das Zwischenstück kann theoretisch dran bleiben, ohne arbeitet es sich aber bequemer.
 
-👉 **[Teardown]()**
+👉 **[Teardown](https://github.com/noone2k/hm2500pub/wiki/Teardown)**
 
 ### Benötigte Komponenten
 
@@ -28,7 +28,7 @@ Beim **B2500** reicht es, das Gehäuse so weit zu öffnen, bis der Deckel und da
 | **Blue Daly** | z. B. DALY 100A 8S-17S mit 1A Active Balancer (40A reichen auch) | |
 
 **Kabel-Tipp:** Es gibt Crimpsets für JST-PH (2,0 mm Pitch). Fertige Kabel sind bequemer, aber schwer zu finden. 
-Meine Lazy-Variante: Fertige Silikonkabel von Amazon **[hier bestellen](https://amazon.de)** (oder bei AliExpress schauen).
+Meine Lazy-Variante: Fertige Silikonkabel von Amazon **[hier bestellen](https://www.amazon.de/vuniversum-Verl%C3%A4ngerung-Flexibel-Computer-Modellbau/dp/B0CLJDT3Z4/)** (oder bei AliExpress schauen).
 Falls ausverkauft: Mal bei RC-Coptern und anderen ähnliche Spielereien gucken. Da sollte man fündig werden.
 
 ### Verkabelung
