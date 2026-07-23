@@ -65,8 +65,6 @@ oder wenn man auf die Buchse auf dem Board anschaut, wo die Aussparung für die 
 Nutze die Daly App (die Version mit dem grünen Symbol, gelabelt als **SMART BMS**). Die Verbindung läuft via Bluetooth, UART oder RS485.
 
 *   **Daly BMS via ESP32:** Das BMS lässt sich per BLE auslesen und schalten. Das passende ESPHome-Projekt dafür stammt von GitHub-User **[syssi/esphome-daly-bms](https://github.com)**. Damit wird das BMS direkt über Bluetooth in Home Assistant eingebunden.
-*   **B2500 Integration:** Für die parallele Steuerung und das Auslesen des B2500 Speichers über BLE/MQTT stehen folgende Quellen bereit:
-    *   **Protokoll & ESPHome-Basis:** Die Dokumentation der Register und Protokoll-Analysen sind im Repository **[noone2k/hm2500pub](https://github.com)** hinterlegt.
     *   **YAML-Generator:** Das Projekt **[tomquist/esphome-b2500](https://github.com)** baut auf diesen Daten auf und bietet einen Generator zur einfacheren Erstellung der ESPHome-Konfiguration.
 *   **Zellenzahl:** Die AutoConfig sollte automatisch **14 Zellen** erkennen.
 
