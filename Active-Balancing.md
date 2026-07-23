@@ -52,8 +52,7 @@ Wenn sich die Farben der Verkabelung bei den Gerätegenerationen nicht gändert 
 oder wenn man auf die Buchse auf dem Board anschaut, wo die Aussparung für die Halterung unten ist ( also die Buchse auch unten ), ist die Nummer 1 , jeweils rechts.
 
 
-![pic aus dem bigboy](img/20260721_130044.jpg)
-
+![example aus dem bigboy](img/20260721_130044.jpg)
 
 ### Inbetriebnahme (Daly)
 1.  **Zuerst** das dicke, schwarze **B- Hauptkabel** anschließen.
