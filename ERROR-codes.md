@@ -99,3 +99,11 @@ OLD-LIST:
 | 91 | HTTPPOST error | |
 | 92 | Operator 309 MOS ||
 
+
+
+---- edit ----
+
+mal ein bash-script rausgekramt, angepasst und gepushed ...
+k.a. wie aktuell die errorcodes noch sind ... vorallem bei den neuesten generationen ....
+
+https://github.com/noone2k/hm2500pub/blob/master/mqtt/bash/_bc2500_mqtt_error.sh
