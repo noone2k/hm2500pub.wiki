@@ -88,3 +88,5 @@ Nochmal kurz ein Verweise auf 3rd Party Tools, die helfen, ggf., Probleme zu ide
 
 * **YAML-Generator:** Das Projekt **[tomquist/esphome-b2500](https://github.com/tomquist/esphome-b2500)** bietet einen Generator zur einfacheren Erstellung der ESPHome-Konfiguration für den BC2500. Erleichtert das Kontrolling der Zellen.
 * Für nen schnellen Check per Chrome ( tablet/handy/Laptop/PC ):  [WEB](https://tomquist.github.io/hmjs/)
+
+* Ganz vergessen: per [[MQTT](https://github.com/noone2k/hm2500pub/wiki/MQTT)] kann man sich natürlich auch die Zellspannungen in eine DB/HA/OH Setup speichern und visualisieren ;)
