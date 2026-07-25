@@ -41,7 +41,7 @@ Mit Schere, Abisolierzange und Wago-Klemmen verbindest du die Kabel des Daly Bal
 *   **3. PH9** (Weiß) ➡️ **5. Balancer** (Blau / B4)
 *   **3. PH8** (Weiß) ➡️ **6. Balancer** (Blau / B5)
 *   *(Pins 4, 5, 6)* (Weiß) ➡️ *(Balancer-Kabel 7 bis 12)*
-*   **7. PH8** (Weiß) ➡️ **13. Balancer** (Blau)
+*   **7. PH9** (Weiß) ➡️ **13. Balancer** (Blau)
 *   **7. PH8** (Weiß) ➡️ **14. Balancer** (Blau)
 *   **8. PH9** (Weiß) ➡️ **15. Balancer** (Blau)
 *   **RED (+)** ➡️ **RED (+)**
